@@ -142,7 +142,10 @@
   "gKF7NMxZ754",
   "mYfm059EHHU",
   "WbM7GP7QoEM",
-  "xlNKNnXdtN4"
+  "xlNKNnXdtN4",
+  "HZjRoKgDnow",
+  "yuvAjI2B8zo",
+  "qKLuiXut3Mw"
  ],
  "published": [
   {
@@ -1112,6 +1115,22 @@
    "source_channel": "Veritasium",
    "category": "earth",
    "publish_at": "2026-11-30T11:10:00Z"
+  },
+  {
+   "video_id": "M5UhxUzUSV0",
+   "title": "لماذا لا يسقط الهيليوم إلى أسفل البالون؟",
+   "source": "HZjRoKgDnow",
+   "source_channel": "Veritasium",
+   "category": "physics",
+   "publish_at": "2026-11-30T14:56:00Z"
+  },
+  {
+   "video_id": "ZHPIrRxMkN0",
+   "title": "هل استخدام كلمات الحشو يثبت أنك ذكي؟",
+   "source": "qKLuiXut3Mw",
+   "source_channel": "AsapSCIENCE",
+   "category": "human-body",
+   "publish_at": "2026-11-30T18:34:00Z"
   }
  ],
  "fails": {
@@ -1395,7 +1414,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 915,
+   "views": 916,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -1519,7 +1538,7 @@
    "likes": 5
   },
   "RgflHWYYePU": {
-   "views": 1025,
+   "views": 1026,
    "likes": 7
   },
   "EeCCP2l-aA4": {
