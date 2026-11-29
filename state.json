@@ -141,7 +141,8 @@
   "V8rT6UI3Crg",
   "gKF7NMxZ754",
   "mYfm059EHHU",
-  "WbM7GP7QoEM"
+  "WbM7GP7QoEM",
+  "xlNKNnXdtN4"
  ],
  "published": [
   {
@@ -1103,6 +1104,14 @@
    "source_channel": "Veritasium",
    "category": "earth",
    "publish_at": "2026-11-30T08:02:00Z"
+  },
+  {
+   "video_id": "9eKqcSpzqfw",
+   "title": "سر الأحواض الزرقاء: كيف نحصل على سماد البوتاس؟",
+   "source": "xlNKNnXdtN4",
+   "source_channel": "Veritasium",
+   "category": "earth",
+   "publish_at": "2026-11-30T11:10:00Z"
   }
  ],
  "fails": {
