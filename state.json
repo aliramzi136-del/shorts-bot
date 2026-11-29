@@ -140,7 +140,8 @@
   "154Xnt8Zxfg",
   "V8rT6UI3Crg",
   "gKF7NMxZ754",
-  "mYfm059EHHU"
+  "mYfm059EHHU",
+  "WbM7GP7QoEM"
  ],
  "published": [
   {
@@ -1094,6 +1095,14 @@
    "source_channel": "The Infographics Show",
    "category": "how-it-works",
    "publish_at": "2026-11-29T21:49:00Z"
+  },
+  {
+   "video_id": "0vDAgnwTUGg",
+   "title": "كيف تظهر أمواج الغول المرعبة في المحيط؟",
+   "source": "WbM7GP7QoEM",
+   "source_channel": "Veritasium",
+   "category": "earth",
+   "publish_at": "2026-11-30T08:02:00Z"
   }
  ],
  "fails": {
@@ -1125,7 +1134,7 @@
    "likes": 0
   },
   "-qNT3ExS5Wc": {
-   "views": 2,
+   "views": 3,
    "likes": 0
   },
   "FvWiq_QFFrU": {
@@ -1301,7 +1310,7 @@
    "likes": 16
   },
   "mCT-EWUa7cQ": {
-   "views": 135,
+   "views": 138,
    "likes": 2
   },
   "byd_eHW-xe0": {
@@ -1317,7 +1326,7 @@
    "likes": 0
   },
   "UTDnyb8h3Ds": {
-   "views": 901,
+   "views": 905,
    "likes": 13
   },
   "OJ1vnFEHwPU": {
@@ -1329,7 +1338,7 @@
    "likes": 0
   },
   "hAykxAL2iBc": {
-   "views": 16,
+   "views": 17,
    "likes": 0
   },
   "waCeI25jcq8": {
@@ -1369,7 +1378,7 @@
    "likes": 0
   },
   "rqVGilwVbqw": {
-   "views": 11,
+   "views": 12,
    "likes": 0
   },
   "K0WF4L8jhvQ": {
@@ -1377,7 +1386,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 909,
+   "views": 915,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -1413,7 +1422,7 @@
    "likes": 0
   },
   "b8ioVVKAaoM": {
-   "views": 401,
+   "views": 404,
    "likes": 10
   },
   "I33AHD-YBJQ": {
@@ -1421,7 +1430,7 @@
    "likes": 12
   },
   "MZliCTuybzU": {
-   "views": 42,
+   "views": 43,
    "likes": 0
   },
   "QpigAnl-qU0": {
@@ -1437,11 +1446,11 @@
    "likes": 0
   },
   "NDPLn_9fWI4": {
-   "views": 66,
+   "views": 67,
    "likes": 1
   },
   "5YDP3I12FtA": {
-   "views": 469,
+   "views": 471,
    "likes": 13
   },
   "IvQjCKzUKIk": {
@@ -1473,11 +1482,11 @@
    "likes": 0
   },
   "XwG5G9kTvRs": {
-   "views": 925,
+   "views": 928,
    "likes": 7
   },
   "D0hew1ueyI4": {
-   "views": 268,
+   "views": 269,
    "likes": 4
   },
   "LJfHZTdi2Gk": {
@@ -1485,11 +1494,11 @@
    "likes": 2
   },
   "OtsnmYrr_3s": {
-   "views": 1,
+   "views": 0,
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 15,
+   "views": 16,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -1497,15 +1506,15 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 499,
+   "views": 502,
    "likes": 5
   },
   "RgflHWYYePU": {
-   "views": 1023,
+   "views": 1025,
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 38,
+   "views": 40,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -1513,8 +1522,16 @@
    "likes": 0
   },
   "8ouAdqAQWCg": {
-   "views": 511,
+   "views": 514,
    "likes": 2
+  },
+  "VDbMyuMptls": {
+   "views": 548,
+   "likes": 5
+  },
+  "04AeAiYa0S4": {
+   "views": 110,
+   "likes": 0
   }
  }
 }
