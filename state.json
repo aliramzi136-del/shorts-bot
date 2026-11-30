@@ -150,7 +150,9 @@
   "NIifnIP_NnQ",
   "t81DrYDi3As",
   "VGU3rbyWFTQ",
-  "jytAQWCc_TI"
+  "jytAQWCc_TI",
+  "KBfIo9sZbC4",
+  "OKsWuqNjomQ"
  ],
  "published": [
   {
@@ -1168,6 +1170,22 @@
    "source_channel": "AsapSCIENCE",
    "category": "animals",
    "publish_at": "2026-12-01T14:48:00Z"
+  },
+  {
+   "video_id": "cG6gX5QbVeA",
+   "title": "كيف يوقف التخدير الشعور بالألم؟",
+   "source": "KBfIo9sZbC4",
+   "source_channel": "Kurzgesagt – In a Nutshell",
+   "category": "human-body",
+   "publish_at": "2026-12-01T18:51:00Z"
+  },
+  {
+   "video_id": "2RV8je-UF0c",
+   "title": "لماذا لا تمرض الخفافيش من الفيروسات القاتلة؟",
+   "source": "OKsWuqNjomQ",
+   "source_channel": "Kurzgesagt – In a Nutshell",
+   "category": "animals",
+   "publish_at": "2026-12-01T21:55:00Z"
   }
  ],
  "fails": {
@@ -1459,7 +1477,7 @@
    "likes": 8
   },
   "-1pxPZ4rBjo": {
-   "views": 98,
+   "views": 100,
    "likes": 1
   },
   "lDsNbdFZAYw": {
@@ -1507,7 +1525,7 @@
    "likes": 0
   },
   "j8n_oe0R3NA": {
-   "views": 5,
+   "views": 6,
    "likes": 1
   },
   "NDPLn_9fWI4": {
