@@ -155,7 +155,8 @@
   "OKsWuqNjomQ",
   "IAVZ8p_igiU",
   "3ibo0pnwpr8",
-  "RQprZZJIb6Y"
+  "RQprZZJIb6Y",
+  "NKeZ_HRk_O8"
  ],
  "published": [
   {
@@ -1213,6 +1214,14 @@
    "source_channel": "Kurzgesagt – In a Nutshell",
    "category": "human-body",
    "publish_at": "2026-12-02T14:47:00Z"
+  },
+  {
+   "video_id": "klaea737ltE",
+   "title": "ماذا يحدث لو تركت باب الثلاجة مفتوحا لتبريد الغرفة؟",
+   "source": "NKeZ_HRk_O8",
+   "source_channel": "Kurzgesagt – In a Nutshell",
+   "category": "physics",
+   "publish_at": "2026-12-02T18:35:00Z"
   }
  ],
  "fails": {
@@ -1420,7 +1429,7 @@
    "likes": 16
   },
   "mCT-EWUa7cQ": {
-   "views": 139,
+   "views": 140,
    "likes": 2
   },
   "byd_eHW-xe0": {
@@ -1672,7 +1681,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 976,
+   "views": 977,
    "likes": 18
   },
   "0upEWUse1Qs": {
