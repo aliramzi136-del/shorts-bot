@@ -156,7 +156,8 @@
   "IAVZ8p_igiU",
   "3ibo0pnwpr8",
   "RQprZZJIb6Y",
-  "NKeZ_HRk_O8"
+  "NKeZ_HRk_O8",
+  "M6nefnNpOZA"
  ],
  "published": [
   {
@@ -1222,6 +1223,14 @@
    "source_channel": "Kurzgesagt – In a Nutshell",
    "category": "physics",
    "publish_at": "2026-12-02T18:35:00Z"
+  },
+  {
+   "video_id": "Y_bXLdr7UcI",
+   "title": "ما هو أقدم مشروب مخمر عرفه التاريخ البشري؟",
+   "source": "M6nefnNpOZA",
+   "source_channel": "SciShow",
+   "category": "history",
+   "publish_at": "2026-12-02T21:21:00Z"
   }
  ],
  "fails": {
@@ -1545,7 +1554,7 @@
    "likes": 10
   },
   "I33AHD-YBJQ": {
-   "views": 1001,
+   "views": 1002,
    "likes": 12
   },
   "MZliCTuybzU": {
@@ -1685,7 +1694,7 @@
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 33,
+   "views": 34,
    "likes": 0
   },
   "X9qH6nt5KD0": {
