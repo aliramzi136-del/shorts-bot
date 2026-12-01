@@ -152,7 +152,10 @@
   "VGU3rbyWFTQ",
   "jytAQWCc_TI",
   "KBfIo9sZbC4",
-  "OKsWuqNjomQ"
+  "OKsWuqNjomQ",
+  "IAVZ8p_igiU",
+  "3ibo0pnwpr8",
+  "RQprZZJIb6Y"
  ],
  "published": [
   {
@@ -1186,6 +1189,30 @@
    "source_channel": "Kurzgesagt – In a Nutshell",
    "category": "animals",
    "publish_at": "2026-12-01T21:55:00Z"
+  },
+  {
+   "video_id": "N7qe9uWI488",
+   "title": "هل يوجد كوكب مدفون داخل كوكب الأرض؟",
+   "source": "IAVZ8p_igiU",
+   "source_channel": "SciShow",
+   "category": "earth",
+   "publish_at": "2026-12-02T07:54:00Z"
+  },
+  {
+   "video_id": "Dd0aHG4UF5w",
+   "title": "لماذا تختفي النجوم عندما تنظر إليها مباشرة؟",
+   "source": "3ibo0pnwpr8",
+   "source_channel": "Vsauce",
+   "category": "human-body",
+   "publish_at": "2026-12-02T11:15:00Z"
+  },
+  {
+   "video_id": "voCJZp1Jibk",
+   "title": "كيف تولد عظامك الكهرباء أثناء المشي؟",
+   "source": "RQprZZJIb6Y",
+   "source_channel": "Kurzgesagt – In a Nutshell",
+   "category": "human-body",
+   "publish_at": "2026-12-02T14:47:00Z"
   }
  ],
  "fails": {
@@ -1393,7 +1420,7 @@
    "likes": 16
   },
   "mCT-EWUa7cQ": {
-   "views": 138,
+   "views": 139,
    "likes": 2
   },
   "byd_eHW-xe0": {
@@ -1485,7 +1512,7 @@
    "likes": 0
   },
   "gMyi2fk9f0U": {
-   "views": 874,
+   "views": 875,
    "likes": 3
   },
   "nR9Ngoiq3B8": {
@@ -1505,7 +1532,7 @@
    "likes": 0
   },
   "b8ioVVKAaoM": {
-   "views": 404,
+   "views": 408,
    "likes": 10
   },
   "I33AHD-YBJQ": {
@@ -1513,7 +1540,7 @@
    "likes": 12
   },
   "MZliCTuybzU": {
-   "views": 44,
+   "views": 45,
    "likes": 0
   },
   "QpigAnl-qU0": {
@@ -1525,7 +1552,7 @@
    "likes": 0
   },
   "j8n_oe0R3NA": {
-   "views": 5,
+   "views": 6,
    "likes": 1
   },
   "NDPLn_9fWI4": {
@@ -1537,7 +1564,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 281,
+   "views": 287,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -1549,7 +1576,7 @@
    "likes": 3
   },
   "umOrattVtWg": {
-   "views": 952,
+   "views": 953,
    "likes": 16
   },
   "sR5St6YFUKA": {
@@ -1561,7 +1588,7 @@
    "likes": 0
   },
   "gtC2Xi30Uqo": {
-   "views": 2,
+   "views": 4,
    "likes": 0
   },
   "XwG5G9kTvRs": {
@@ -1569,11 +1596,11 @@
    "likes": 7
   },
   "D0hew1ueyI4": {
-   "views": 272,
+   "views": 273,
    "likes": 4
   },
   "LJfHZTdi2Gk": {
-   "views": 31,
+   "views": 32,
    "likes": 2
   },
   "OtsnmYrr_3s": {
@@ -1581,11 +1608,11 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 19,
+   "views": 22,
    "likes": 0
   },
   "o72sBAj5W1I": {
-   "views": 52,
+   "views": 53,
    "likes": 1
   },
   "V1Ej5NiTcbk": {
@@ -1597,7 +1624,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 42,
+   "views": 45,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -1605,19 +1632,19 @@
    "likes": 0
   },
   "8ouAdqAQWCg": {
-   "views": 514,
+   "views": 516,
    "likes": 2
   },
   "VDbMyuMptls": {
-   "views": 548,
+   "views": 549,
    "likes": 5
   },
   "04AeAiYa0S4": {
-   "views": 112,
+   "views": 113,
    "likes": 0
   },
   "nS2tu2Dq3TU": {
-   "views": 896,
+   "views": 897,
    "likes": 13
   },
   "DdRQ02n79NU": {
@@ -1625,7 +1652,7 @@
    "likes": 1
   },
   "9yxWcAiT_vA": {
-   "views": 358,
+   "views": 357,
    "likes": 1
   },
   "m4Ul0Jm18Yk": {
@@ -1633,12 +1660,28 @@
    "likes": 0
   },
   "jhRXH2oaM34": {
-   "views": 25,
+   "views": 27,
    "likes": 0
   },
   "P_OMV1ECZyw": {
    "views": 64,
    "likes": 3
+  },
+  "Zga8n_acG08": {
+   "views": 737,
+   "likes": 7
+  },
+  "2DZW3FmCjws": {
+   "views": 976,
+   "likes": 18
+  },
+  "0upEWUse1Qs": {
+   "views": 33,
+   "likes": 0
+  },
+  "X9qH6nt5KD0": {
+   "views": 2,
+   "likes": 0
   }
  }
 }
