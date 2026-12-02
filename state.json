@@ -157,7 +157,11 @@
   "3ibo0pnwpr8",
   "RQprZZJIb6Y",
   "NKeZ_HRk_O8",
-  "M6nefnNpOZA"
+  "M6nefnNpOZA",
+  "RX8RSH1xGQc",
+  "H636ZgZeA8U",
+  "x-vpfrs7RIs",
+  "XwBZx1cXEdM"
  ],
  "published": [
   {
@@ -1231,6 +1235,30 @@
    "source_channel": "SciShow",
    "category": "history",
    "publish_at": "2026-12-02T21:21:00Z"
+  },
+  {
+   "video_id": "0mC98yHWctY",
+   "title": "كيف تساعد أسماك القرش في حماية البيئة البحرية؟",
+   "source": "H636ZgZeA8U",
+   "source_channel": "BBC Earth",
+   "category": "animals",
+   "publish_at": "2026-12-03T08:04:00Z"
+  },
+  {
+   "video_id": "ovbG9DJkQn4",
+   "title": "لماذا لا تصطدم الطائرات بالطيور في السماء غالبا؟",
+   "source": "x-vpfrs7RIs",
+   "source_channel": "MinuteEarth",
+   "category": "how-it-works",
+   "publish_at": "2026-12-03T13:56:00Z"
+  },
+  {
+   "video_id": "wRmK0kRvB-8",
+   "title": "لماذا لا تقع الألعاب الدوارة عند دورانها؟",
+   "source": "XwBZx1cXEdM",
+   "source_channel": "SmarterEveryDay",
+   "category": "physics",
+   "publish_at": "2026-12-03T19:49:00Z"
   }
  ],
  "fails": {
@@ -1302,7 +1330,7 @@
    "likes": 0
   },
   "-HVFkXcEAR8": {
-   "views": 18,
+   "views": 19,
    "likes": 0
   },
   "-wPBMBUqXtM": {
@@ -1478,7 +1506,7 @@
    "likes": 2
   },
   "2dVyXomwxZg": {
-   "views": 80,
+   "views": 81,
    "likes": 0
   },
   "-ft1YrJXmYI": {
@@ -1486,7 +1514,7 @@
    "likes": 6
   },
   "t_InIykU0Rk": {
-   "views": 9,
+   "views": 10,
    "likes": 0
   },
   "tS3FuGsb6Bk": {
@@ -1494,7 +1522,7 @@
    "likes": 7
   },
   "w0I26lLFsGk": {
-   "views": 820,
+   "views": 821,
    "likes": 5
   },
   "jFxbex6dCIc": {
@@ -1514,7 +1542,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 917,
+   "views": 918,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -1530,7 +1558,7 @@
    "likes": 0
   },
   "gMyi2fk9f0U": {
-   "views": 875,
+   "views": 877,
    "likes": 3
   },
   "nR9Ngoiq3B8": {
@@ -1550,7 +1578,7 @@
    "likes": 0
   },
   "b8ioVVKAaoM": {
-   "views": 408,
+   "views": 409,
    "likes": 10
   },
   "I33AHD-YBJQ": {
@@ -1570,7 +1598,7 @@
    "likes": 0
   },
   "j8n_oe0R3NA": {
-   "views": 6,
+   "views": 7,
    "likes": 1
   },
   "NDPLn_9fWI4": {
@@ -1594,11 +1622,11 @@
    "likes": 3
   },
   "umOrattVtWg": {
-   "views": 953,
+   "views": 955,
    "likes": 16
   },
   "sR5St6YFUKA": {
-   "views": 1106,
+   "views": 1107,
    "likes": 14
   },
   "WSsBMI0rYe4": {
@@ -1606,7 +1634,7 @@
    "likes": 0
   },
   "gtC2Xi30Uqo": {
-   "views": 4,
+   "views": 3,
    "likes": 0
   },
   "XwG5G9kTvRs": {
@@ -1618,15 +1646,15 @@
    "likes": 4
   },
   "LJfHZTdi2Gk": {
-   "views": 32,
+   "views": 33,
    "likes": 2
   },
   "OtsnmYrr_3s": {
-   "views": 0,
+   "views": 2,
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 22,
+   "views": 29,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -1634,19 +1662,19 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 502,
+   "views": 505,
    "likes": 5
   },
   "RgflHWYYePU": {
-   "views": 1026,
+   "views": 1027,
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 45,
+   "views": 47,
    "likes": 1
   },
   "pZi8WEeOngY": {
-   "views": 4,
+   "views": 6,
    "likes": 0
   },
   "8ouAdqAQWCg": {
@@ -1654,15 +1682,15 @@
    "likes": 2
   },
   "VDbMyuMptls": {
-   "views": 549,
+   "views": 554,
    "likes": 5
   },
   "04AeAiYa0S4": {
-   "views": 113,
+   "views": 116,
    "likes": 0
   },
   "nS2tu2Dq3TU": {
-   "views": 898,
+   "views": 899,
    "likes": 13
   },
   "DdRQ02n79NU": {
@@ -1670,11 +1698,11 @@
    "likes": 1
   },
   "9yxWcAiT_vA": {
-   "views": 357,
+   "views": 359,
    "likes": 1
   },
   "m4Ul0Jm18Yk": {
-   "views": 0,
+   "views": 2,
    "likes": 0
   },
   "jhRXH2oaM34": {
@@ -1682,11 +1710,11 @@
    "likes": 0
   },
   "P_OMV1ECZyw": {
-   "views": 64,
+   "views": 68,
    "likes": 3
   },
   "Zga8n_acG08": {
-   "views": 737,
+   "views": 736,
    "likes": 7
   },
   "2DZW3FmCjws": {
@@ -1694,16 +1722,72 @@
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 34,
+   "views": 39,
    "likes": 0
   },
   "X9qH6nt5KD0": {
-   "views": 2,
+   "views": 3,
    "likes": 0
   },
   "eShK-5dpblE": {
-   "views": 162,
+   "views": 164,
+   "likes": 0
+  },
+  "vRJkIO_hOmY": {
+   "views": 907,
+   "likes": 10
+  },
+  "7pakMDj3fkc": {
+   "views": 157,
+   "likes": 0
+  },
+  "Hq5mAriGC44": {
+   "views": 7,
+   "likes": 0
+  },
+  "WJOXGvFOz7c": {
+   "views": 6,
+   "likes": 0
+  },
+  "0vDAgnwTUGg": {
+   "views": 855,
+   "likes": 11
+  },
+  "9eKqcSpzqfw": {
+   "views": 69,
+   "likes": 0
+  },
+  "M5UhxUzUSV0": {
+   "views": 698,
+   "likes": 4
+  },
+  "ZHPIrRxMkN0": {
+   "views": 2,
+   "likes": 0
+  },
+  "UW6nvdXT-1Q": {
+   "views": 10,
    "likes": 0
   }
- }
+ },
+ "used_visuals": [
+  "i164899",
+  "i4451281",
+  "i79836",
+  "i8199770",
+  "v1890",
+  "v191024",
+  "i1635657",
+  "i3416516",
+  "i4611645",
+  "i69584",
+  "v27477",
+  "v995",
+  "i1177291",
+  "i1276384",
+  "i63190",
+  "v10448",
+  "v21168",
+  "v496"
+ ]
 }
