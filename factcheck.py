@@ -1,9 +1,9 @@
 """مراجع الحقائق التلقائي: بيراجع كل ادعاء في السكريبت بالبحث على الإنترنت قبل الإنتاج.
 النتيجة: pass (يكمل) / fix (يصلّح ويراجع تاني) / reject (يرفض الفكرة ويجرب غيرها)."""
 import json, re, time
-import gemini
+import config, gemini
 
-PROMPT = """You are a strict fact-checker for short educational videos in Arabic.
+PROMPT = """You are a strict fact-checker for short educational videos in {lang}.
 Below is a script split into scenes. Using web search, verify EVERY factual claim: numbers, dates, names, cause-and-effect, "scientists discovered", and superlatives like "the biggest / first / only".
 
 SCRIPT:
@@ -13,13 +13,13 @@ SOURCE VIDEO TITLE (context only, it may itself be wrong): {title}
 
 Decide:
 - "pass": every claim is accurate and well supported by reliable sources.
-- "fix": some claims are wrong, exaggerated or unverifiable, but the topic is fine. Return corrected scenes in the same structure: simple Arabic, 5-7 scenes, 85-105 words in total, remove or soften anything unverifiable, keep the hook, keep the final question to the audience and the short follow line at the very end, update each scene's "query" and "alt" (English stock-footage search words for the specific subject) so they still match the corrected text.
-- "reject": the topic is mostly false or a myth, is medical/health advice, political, about breaking news, or cannot be made accurate.
+- "fix": some claims are wrong, exaggerated or unverifiable, but the topic is fine. Return corrected scenes in the same structure: simple {lang}, 5-7 scenes, 85-105 words in total, remove or soften anything unverifiable, keep the hook, keep the final question to the audience and the short follow line at the very end, update each scene's "query" and "alt" (English stock-footage search words for the specific subject) so they still match the corrected text.
+- "reject": the topic is mostly false or a myth, is medical/health advice, about alcohol/drugs/smoking/gambling, sexual or vulgar or toilet-related, political, about breaking news, or cannot be made accurate.
 
 When in doubt, choose "fix" or "reject", never "pass".
 
 Return ONLY JSON, no markdown:
-{{"verdict": "pass|fix|reject", "issues": ["..."], "title": "corrected Arabic title or the same one", "scenes": [{{"text": "", "query": "", "alt": ""}}]}}
+{{"verdict": "pass|fix|reject", "issues": ["..."], "title": "corrected {lang} title or the same one", "scenes": [{{"text": "", "query": "", "alt": ""}}]}}
 """
 
 def _parse(text):
@@ -32,7 +32,7 @@ def _parse(text):
 
 def _check(script, idea):
     scenes_txt = "\n".join(f"{i+1}. {s['text']}" for i, s in enumerate(script["scenes"]))
-    prompt = PROMPT.format(script=f"Title: {script['title']}\n{scenes_txt}", title=idea["title"])
+    prompt = PROMPT.format(script=f"Title: {script['title']}\n{scenes_txt}", title=idea["title"], lang=config.LANG_NAME)
     try:
         text = gemini.call(prompt, search=True, temperature=0.2)
     except Exception as e:

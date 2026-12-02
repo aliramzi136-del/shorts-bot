@@ -23,6 +23,10 @@ def _notes():
 def prepare(script):
     """بيضيف مفتاح tts لكل مشهد. لو فشل، النص الأصلي بيتستخدم زي ما هو."""
     scenes = script["scenes"]
+    if config.LANG_CODE != "ar":      # التشكيل للعربي بس
+        for s in scenes:
+            s["tts"] = s["text"]
+        return script
     try:
         listing = "\n".join(f"{i + 1}. {s['text']}" for i, s in enumerate(scenes))
         text = gemini.call(PROMPT.format(scenes=listing, n=len(scenes), notes=_notes()), json_mode=True, temperature=0.1)

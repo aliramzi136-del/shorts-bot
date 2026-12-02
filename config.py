@@ -1,5 +1,10 @@
 """كل الإعدادات في مكان واحد. عدّل هنا بس."""
 
+# ---------- لغة القناة (الافتراضي: عربي = القناة الحالية) ----------
+LANG_CODE = "ar"
+LANG_NAME = "Arabic"
+FOLLOW_LINE = "تابعنا لحقيقة جديدة كل يوم"
+
 # ---------- النيش ----------
 NICHE_NAME = "حقائق علمية وغرائب الكون"
 NICHE_DESCRIPTION = "حقائق مدهشة عن العلوم والفضاء والجسم البشري والحيوانات والتاريخ الغريب"
@@ -8,6 +13,9 @@ NICHE_DESCRIPTION = "حقائق مدهشة عن العلوم والفضاء وا
 SOURCE_CHANNELS = [
     "@RealLifeLore", "@Kurzgesagt", "@veritasium", "@AsapSCIENCE",
     "@TheInfographicsShow", "@Vsauce", "@SciShow", "@TomScottGo",
+    # مصادر إضافية (لو الـ handle مش صح بيتخطاه السيستم من غير ما يقع)
+    "@MinuteEarth", "@minutephysics", "@PBSSpaceTime", "@SmarterEveryDay",
+    "@NatGeo", "@BBCEarth", "@TED-Ed", "@Fireship",
 ]
 
 # ---------- اكتشاف الـ Outliers ----------
@@ -28,9 +36,9 @@ SUB_FONT = "Noto Sans Arabic"
 
 # ---------- الجدولة (بتوقيت UTC) ----------
 # مصر شتاءً = UTC+2 ، السعودية = UTC+3
-SLOTS_UTC = ["08:00", "11:30", "15:00", "18:30", "21:30"]
+SLOTS_UTC = ["08:00", "14:00", "19:30"]
 SLOT_JITTER_MIN = 25
-VIDEOS_PER_DAY = 5
+VIDEOS_PER_DAY = 3
 CATEGORY_ID = "27"  # Education
 
 # ---------- جودة الفيديو ----------
@@ -61,3 +69,15 @@ CATEGORY_FOOTAGE = {
 # ملاحظات نطق بتتبعت لـ Gemini وقت التشكيل. ضيف هنا أي كلمة بتتنطق غلط، مثلًا:
 # "اكتب كلمة (بلازما) مشكولة هكذا: بِلَازْمَا"
 PRONUNCIATION_NOTES = []
+
+
+# ---------- تعدد القنوات ----------
+# من غير متغير CHANNEL بتشتغل القناة العربية زي ما هي. مع CHANNEL=en_science بيتحمّل
+# ملف channel_en_science.py وبيغطي أي إعداد مكتوب فيه (النيش واللغة والصوت والمواعيد).
+import os as _os, importlib as _il
+_CH = _os.environ.get("CHANNEL", "")
+if _CH:
+    _m = _il.import_module(f"channel_{_CH}")
+    for _k, _v in vars(_m).items():
+        if _k.isupper():
+            globals()[_k] = _v

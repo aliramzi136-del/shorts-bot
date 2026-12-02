@@ -1,6 +1,8 @@
 import json, os
 
-PATH = os.path.join(os.path.dirname(__file__), "state.json")
+# كل قناة ليها ملف حالة خاص بيها (القناة العربية: state.json)
+_NAME = os.environ.get("CHANNEL", "")
+PATH = os.path.join(os.path.dirname(__file__), f"state_{_NAME}.json" if _NAME else "state.json")
 
 def load():
     if os.path.exists(PATH):

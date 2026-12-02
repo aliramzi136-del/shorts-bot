@@ -1,4 +1,4 @@
-"""رفع وجدولة على يوتيوب (videos.insert = 1600 وحدة quota)."""
+"""رفع وجدولة على يوتيوب (videos.insert)."""
 import os
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
@@ -21,7 +21,7 @@ def upload(path, script, publish_at_iso):
             "title": script["title"][:95],
             "description": f"{script.get('description', '')}\n\n#Shorts {hashtags}",
             "tags": tags[:15], "categoryId": config.CATEGORY_ID,
-            "defaultLanguage": "ar", "defaultAudioLanguage": "ar",
+            "defaultLanguage": config.LANG_CODE, "defaultAudioLanguage": config.LANG_CODE,
         },
         # publishAt بيشتغل بس مع private، ويوتيوب بيحوله public في الميعاد
         "status": {"privacyStatus": "private", "publishAt": publish_at_iso,

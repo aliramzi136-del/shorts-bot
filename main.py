@@ -2,7 +2,7 @@
 كل تشغيل بيكمّل الناقص ليوم بكرة (UTC) لحد ما يوصل لـ 5 فيديوهات مجدولة.
 الـ workflow بيشتغل أكتر من مرة في اليوم، فلو فشل مرة التشغيل اللي بعده بيكمّل."""
 import argparse, os, random, re, shutil, sys, tempfile, time, datetime as dt
-import config, state, sources, scriptgen, factcheck, tashkeel, topicfilter, learning, voice, footage, render
+import config, state, sources, ideas, scriptgen, factcheck, tashkeel, topicfilter, learning, voice, footage, render
 
 def utcnow():
     return dt.datetime.now(dt.timezone.utc)
@@ -25,14 +25,17 @@ def slot_times(day, first_index, n):
 def hook_text(script):
     t = script["scenes"][0]["text"].strip()
     first = re.split(r"[.!؟?،,:]", t)[0].strip() or t
+    if config.LANG_CODE != "ar":
+        first = first.upper()
     words = first.split()[:9]
     return r"\N".join(" ".join(words[i:i + 3]) for i in range(0, len(words), 3))
 
-def make_video(script, workdir):
+def make_video(script, workdir, used_clips=None):
     voice_name = random.choice(config.VOICES)
     texts = [s.get("tts") or s["text"] for s in script["scenes"]]
     audio, durs, scene_words = voice.synth_script(texts, voice_name, workdir)   # صوت واحد متصل
-    used_clips, parts = set(), []
+    used_clips = used_clips if used_clips is not None else set()
+    parts = []
     cat_q = config.CATEGORY_FOOTAGE.get(script.get("category", "other"), config.CATEGORY_FOOTAGE["other"])
     for i, sc in enumerate(script["scenes"]):
         queries = [sc.get("query"), sc.get("alt"), script.get("topic_query"), random.choice(cat_q)]
@@ -89,7 +92,17 @@ def main():
     candidates = sources.find_candidates(st["used_source_ids"])
     candidates = [c for c in candidates if st["fails"].get(c["id"], 0) < 2]
     print(f"لقيت {len(candidates)} فكرة مرشحة")
-    candidates = topicfilter.filter_candidates(candidates, hints=learning.hints(st))
+    recent = [p.get("title", "") for p in st["published"][-40:]]
+    hint = learning.hints(st)
+    if recent:   # عشان المواضيع ما تتكررش
+        hint = (hint + " " if hint else "") + "Avoid topics too similar to these recent videos: " + " | ".join(recent[-25:]) + "."
+    print("[i] تلميحات التعلم:", (hint[:300] + "...") if len(hint) > 300 else (hint or "(لسه مفيش بيانات كفاية)"))
+    candidates = topicfilter.filter_candidates(candidates, hints=hint)
+    if len(candidates) < need * 3:   # الأفكار قربت تخلص: نكمّل بأفكار ثابتة من Gemini
+        extra = ideas.generate(need * 4, recent)
+        extra = [e for e in extra if e["id"] not in st["used_source_ids"]]
+        print(f"[i] أفكار المصادر قليلة ({len(candidates)}) - ضفت {len(extra)} فكرة احتياطية")
+        candidates += extra
 
     done = fails = 0
     deadline = time.time() + config.MAX_RUN_MINUTES * 60
@@ -102,7 +115,7 @@ def main():
         print(f"\n== [{done + 1}/{need}] {idea['title']} ({idea['channel']}, x{idea['score']:.1f})")
         workdir = tempfile.mkdtemp(prefix="short_")
         try:
-            transcript = sources.get_transcript(idea["id"])
+            transcript = "" if idea["id"].startswith("gen:") else sources.get_transcript(idea["id"])
             script = scriptgen.generate(idea, transcript)
             script = factcheck.review(script, idea)
             if script is None:
@@ -112,7 +125,10 @@ def main():
                 continue
             print("   العنوان:", script["title"])
             script = tashkeel.prepare(script)
-            final = make_video(script, workdir)
+            used_before = set(st.get("used_visuals", []))
+            used_now = set(used_before)
+            final = make_video(script, workdir, used_clips=used_now)
+            st["used_visuals"] = (st.get("used_visuals", []) + sorted(used_now - used_before))[-200:]
             if args.no_upload:
                 os.makedirs(args.out, exist_ok=True)
                 dest = os.path.join(args.out, f"{done + 1}.mp4")

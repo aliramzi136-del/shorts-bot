@@ -8,12 +8,25 @@ def _norm(w):
     w = w.lower().strip()
     return w[:-1] if len(w) > 3 and w.endswith("s") else w
 
+# لقطات الأشخاص العشوائية بتبان بعيدة عن الموضوع وأداؤها أضعف، فبنخصم منها إلا لو المشهد نفسه عن بشر
+PEOPLE = {"man", "woman", "girl", "boy", "person", "people", "face", "portrait", "child", "kid", "baby",
+          "model", "lady", "male", "female", "student", "businessman", "businesswoman", "couple", "family",
+          "smile", "smiling", "happy", "young", "adult", "guy", "teen", "teenager"}
+PEOPLE_PENALTY = 0.6
+BAD_TAGS = {"greenscreen", "chroma", "chromakey", "transparent", "alpha", "isolated", "overlay", "mockup", "template"}
+
 def _score(tags, query):
     words = {_norm(x) for x in re.findall(r"[A-Za-z]+", tags or "")}
     toks = [_norm(t) for t in re.findall(r"[A-Za-z]+", query or "") if len(t) > 2]
     if not toks:
         return 0.0
-    return sum(1 for t in toks if t in words) / len(toks)
+    sc = sum(1 for t in toks if t in words) / len(toks)
+    if (words & PEOPLE) and not (set(toks) & PEOPLE):
+        sc -= PEOPLE_PENALTY
+    # لقطات الخلفية الخضرا (Green screen) والشفافة بتبان وحشة، فبنستبعدها
+    if (words & BAD_TAGS) or "green screen" in (tags or "").lower() or "chroma key" in (tags or "").lower():
+        sc -= 1.0
+    return sc
 
 def _get(url, **params):
     for attempt in range(2):
