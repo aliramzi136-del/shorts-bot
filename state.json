@@ -161,7 +161,12 @@
   "RX8RSH1xGQc",
   "H636ZgZeA8U",
   "x-vpfrs7RIs",
-  "XwBZx1cXEdM"
+  "XwBZx1cXEdM",
+  "mxpuV33vpNk",
+  "q0QFv4iMz3I",
+  "568-39aOZkw",
+  "jsAFbi4HgFg",
+  "sYdXa_yp0fc"
  ],
  "published": [
   {
@@ -1259,6 +1264,30 @@
    "source_channel": "SmarterEveryDay",
    "category": "physics",
    "publish_at": "2026-12-03T19:49:00Z"
+  },
+  {
+   "video_id": "Ianla5bcaAc",
+   "title": "كيف تستخدم الدلافين الإسفنج كأدوات ذكية؟",
+   "source": "q0QFv4iMz3I",
+   "source_channel": "BBC Earth",
+   "category": "animals",
+   "publish_at": "2026-12-04T08:05:00Z"
+  },
+  {
+   "video_id": "kh-UTDm_Eg4",
+   "title": "هل الفضاء الفارغ ليس فارغاً حقاً؟",
+   "source": "568-39aOZkw",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2026-12-04T14:03:00Z"
+  },
+  {
+   "video_id": "QwVRv8NuuHA",
+   "title": "كيف يتحرك وتر الجيتار حقا عند العزف؟",
+   "source": "sYdXa_yp0fc",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-04T19:54:00Z"
   }
  ],
  "fails": {
@@ -1278,7 +1307,7 @@
    "likes": 0
   },
   "S0BAywuoXAk": {
-   "views": 6,
+   "views": 7,
    "likes": 0
   },
   "VQ1ZrcBM1lI": {
@@ -1654,7 +1683,7 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 29,
+   "views": 31,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -1722,7 +1751,7 @@
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 39,
+   "views": 40,
    "likes": 0
   },
   "X9qH6nt5KD0": {
@@ -1734,7 +1763,7 @@
    "likes": 0
   },
   "vRJkIO_hOmY": {
-   "views": 907,
+   "views": 912,
    "likes": 10
   },
   "7pakMDj3fkc": {
@@ -1788,6 +1817,26 @@
   "i63190",
   "v10448",
   "v21168",
-  "v496"
+  "v496",
+  "i4839056",
+  "i5310424",
+  "i63099",
+  "i634572",
+  "i8265114",
+  "i906166",
+  "v24902",
+  "i2101486",
+  "i2191719",
+  "i7768168",
+  "v27238",
+  "v5192",
+  "v6044",
+  "i2089802",
+  "i2141120",
+  "i2589863",
+  "i4564713",
+  "i4767275",
+  "i570216",
+  "v1651"
  ]
 }
