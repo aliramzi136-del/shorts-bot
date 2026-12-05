@@ -169,7 +169,10 @@
   "sYdXa_yp0fc",
   "0USB9ARf-9c",
   "rXba_rlNCjo",
-  "_9bmrDZRsmo"
+  "_9bmrDZRsmo",
+  "bx0glWbuP20",
+  "EAuscabJPAk",
+  "myyayMNB3mQ"
  ],
  "published": [
   {
@@ -1315,6 +1318,30 @@
    "source_channel": "BBC Earth",
    "category": "animals",
    "publish_at": "2026-12-05T19:54:00Z"
+  },
+  {
+   "video_id": "-T5lg06ziPc",
+   "title": "لماذا تملك الجبال جذوراً عملاقة في باطن الأرض؟",
+   "source": "bx0glWbuP20",
+   "source_channel": "SciShow",
+   "category": "earth",
+   "publish_at": "2026-12-06T07:56:00Z"
+  },
+  {
+   "video_id": "H9RyQY8n4tQ",
+   "title": "لماذا يطفو رواد الفضاء في المحطة الدولية؟",
+   "source": "EAuscabJPAk",
+   "source_channel": "Veritasium",
+   "category": "space",
+   "publish_at": "2026-12-06T13:58:00Z"
+  },
+  {
+   "video_id": "lKBlvUICoSI",
+   "title": "ماذا سيحدث لو انشق المحيط نصفين؟",
+   "source": "myyayMNB3mQ",
+   "source_channel": "AsapSCIENCE",
+   "category": "earth",
+   "publish_at": "2026-12-06T19:55:00Z"
   }
  ],
  "fails": {
@@ -1574,7 +1601,7 @@
    "likes": 0
   },
   "tS3FuGsb6Bk": {
-   "views": 970,
+   "views": 971,
    "likes": 7
   },
   "w0I26lLFsGk": {
@@ -1634,7 +1661,7 @@
    "likes": 0
   },
   "b8ioVVKAaoM": {
-   "views": 412,
+   "views": 413,
    "likes": 10
   },
   "I33AHD-YBJQ": {
@@ -1666,7 +1693,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 287,
+   "views": 288,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -1694,8 +1721,8 @@
    "likes": 0
   },
   "XwG5G9kTvRs": {
-   "views": 928,
-   "likes": 7
+   "views": 929,
+   "likes": 6
   },
   "D0hew1ueyI4": {
    "views": 273,
@@ -1710,11 +1737,11 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 33,
+   "views": 35,
    "likes": 0
   },
   "o72sBAj5W1I": {
-   "views": 53,
+   "views": 54,
    "likes": 1
   },
   "V1Ej5NiTcbk": {
@@ -1734,7 +1761,7 @@
    "likes": 0
   },
   "8ouAdqAQWCg": {
-   "views": 516,
+   "views": 517,
    "likes": 2
   },
   "VDbMyuMptls": {
@@ -1754,23 +1781,23 @@
    "likes": 1
   },
   "9yxWcAiT_vA": {
-   "views": 361,
+   "views": 362,
    "likes": 1
   },
   "m4Ul0Jm18Yk": {
-   "views": 3,
+   "views": 2,
    "likes": 0
   },
   "jhRXH2oaM34": {
-   "views": 29,
+   "views": 32,
    "likes": 0
   },
   "P_OMV1ECZyw": {
-   "views": 70,
+   "views": 71,
    "likes": 4
   },
   "Zga8n_acG08": {
-   "views": 736,
+   "views": 737,
    "likes": 7
   },
   "2DZW3FmCjws": {
@@ -1778,7 +1805,7 @@
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 40,
+   "views": 42,
    "likes": 0
   },
   "X9qH6nt5KD0": {
@@ -1790,15 +1817,15 @@
    "likes": 0
   },
   "vRJkIO_hOmY": {
-   "views": 918,
+   "views": 920,
    "likes": 10
   },
   "7pakMDj3fkc": {
-   "views": 158,
+   "views": 157,
    "likes": 0
   },
   "Hq5mAriGC44": {
-   "views": 7,
+   "views": 8,
    "likes": 0
   },
   "WJOXGvFOz7c": {
@@ -1814,7 +1841,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 702,
+   "views": 707,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -1826,11 +1853,11 @@
    "likes": 0
   },
   "R1BowVcP1G4": {
-   "views": 4,
+   "views": 6,
    "likes": 0
   },
   "rh_xAvJmorc": {
-   "views": 402,
+   "views": 395,
    "likes": 7
   },
   "qfZJB22BBZg": {
@@ -1838,7 +1865,7 @@
    "likes": 0
   },
   "cG6gX5QbVeA": {
-   "views": 27,
+   "views": 29,
    "likes": 0
   },
   "2RV8je-UF0c": {
@@ -1854,7 +1881,19 @@
    "likes": 1
   },
   "voCJZp1Jibk": {
-   "views": 45,
+   "views": 52,
+   "likes": 1
+  },
+  "klaea737ltE": {
+   "views": 2,
+   "likes": 0
+  },
+  "Y_bXLdr7UcI": {
+   "views": 3,
+   "likes": 0
+  },
+  "0mC98yHWctY": {
+   "views": 148,
    "likes": 1
   }
  },
@@ -1916,6 +1955,25 @@
   "i457251",
   "v218364",
   "v252809",
-  "v383541"
+  "v383541",
+  "i10489603",
+  "i1664805",
+  "i1851643",
+  "i6362616",
+  "i7858482",
+  "v18390",
+  "i4782800",
+  "i5911371",
+  "i67737",
+  "v243156",
+  "v4",
+  "v41714",
+  "v5",
+  "i10233281",
+  "i11015",
+  "i3513113",
+  "i5211338",
+  "i8509243",
+  "i8738135"
  ]
 }
