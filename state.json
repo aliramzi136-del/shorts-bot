@@ -175,7 +175,10 @@
   "myyayMNB3mQ",
   "or7HNFrK3Lg",
   "lwXglE0ZDKo",
-  "744fHerowJ4"
+  "744fHerowJ4",
+  "7ch2Wg28R-w",
+  "5lCWqEFVzbY",
+  "ZWSvHBG7X0w"
  ],
  "published": [
   {
@@ -1369,6 +1372,30 @@
    "source_channel": "MinuteEarth",
    "category": "physics",
    "publish_at": "2026-12-07T19:51:00Z"
+  },
+  {
+   "video_id": "Qd2k-z1egnM",
+   "title": "لماذا تعد أعشاب البحر خزانات هامة للكربون؟",
+   "source": "7ch2Wg28R-w",
+   "source_channel": "BBC Earth",
+   "category": "earth",
+   "publish_at": "2026-12-08T07:48:00Z"
+  },
+  {
+   "video_id": "hBGwW603hyc",
+   "title": "لماذا تثبت قطة بصرياً عند السقوط دائماً؟",
+   "source": "5lCWqEFVzbY",
+   "source_channel": "SmarterEveryDay",
+   "category": "physics",
+   "publish_at": "2026-12-08T13:56:00Z"
+  },
+  {
+   "video_id": "1dHR4Sz2CRw",
+   "title": "هل ترفع حساسية الكاميرا حقاً؟",
+   "source": "ZWSvHBG7X0w",
+   "source_channel": "minutephysics",
+   "category": "how-it-works",
+   "publish_at": "2026-12-08T19:46:00Z"
   }
  ],
  "fails": {
@@ -1380,7 +1407,9 @@
   "QjhqB3tC1Ko": 1,
   "PXbVn-f_wuM": 1,
   "LiAAayT_v84": 1,
-  "_vR9j223Kiw": 1
+  "_vR9j223Kiw": 1,
+  "5kjAhcr6-ro": 1,
+  "eb8x2tz_pgc": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -1500,7 +1529,7 @@
    "likes": 1
   },
   "uDgG9TRJxNk": {
-   "views": 958,
+   "views": 959,
    "likes": 6
   },
   "XRh9NCTJEjI": {
@@ -1544,7 +1573,7 @@
    "likes": 1
   },
   "9JTVvECOgGw": {
-   "views": 24,
+   "views": 26,
    "likes": 1
   },
   "TF21XGJz5Ro": {
@@ -1648,7 +1677,7 @@
    "likes": 0
   },
   "K0WF4L8jhvQ": {
-   "views": 111,
+   "views": 112,
    "likes": 0
   },
   "Dvi1FfTOfic": {
@@ -1708,8 +1737,8 @@
    "likes": 0
   },
   "j8n_oe0R3NA": {
-   "views": 7,
-   "likes": 1
+   "views": 9,
+   "likes": 2
   },
   "NDPLn_9fWI4": {
    "views": 67,
@@ -1720,7 +1749,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 288,
+   "views": 290,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -1764,7 +1793,7 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 35,
+   "views": 37,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -1780,7 +1809,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 50,
+   "views": 53,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -1808,7 +1837,7 @@
    "likes": 1
   },
   "9yxWcAiT_vA": {
-   "views": 367,
+   "views": 368,
    "likes": 1
   },
   "m4Ul0Jm18Yk": {
@@ -1828,7 +1857,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 979,
+   "views": 981,
    "likes": 18
   },
   "0upEWUse1Qs": {
@@ -1848,11 +1877,11 @@
    "likes": 10
   },
   "7pakMDj3fkc": {
-   "views": 158,
+   "views": 159,
    "likes": 0
   },
   "Hq5mAriGC44": {
-   "views": 9,
+   "views": 10,
    "likes": 0
   },
   "WJOXGvFOz7c": {
@@ -1868,7 +1897,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 712,
+   "views": 718,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -1876,11 +1905,11 @@
    "likes": 0
   },
   "UW6nvdXT-1Q": {
-   "views": 12,
+   "views": 18,
    "likes": 0
   },
   "R1BowVcP1G4": {
-   "views": 6,
+   "views": 7,
    "likes": 0
   },
   "rh_xAvJmorc": {
@@ -1892,7 +1921,7 @@
    "likes": 0
   },
   "cG6gX5QbVeA": {
-   "views": 34,
+   "views": 35,
    "likes": 0
   },
   "2RV8je-UF0c": {
@@ -1900,15 +1929,15 @@
    "likes": 0
   },
   "N7qe9uWI488": {
-   "views": 9,
+   "views": 10,
    "likes": 0
   },
   "Dd0aHG4UF5w": {
-   "views": 70,
+   "views": 72,
    "likes": 1
   },
   "voCJZp1Jibk": {
-   "views": 53,
+   "views": 54,
    "likes": 1
   },
   "klaea737ltE": {
@@ -1936,7 +1965,15 @@
    "likes": 3
   },
   "kh-UTDm_Eg4": {
-   "views": 191,
+   "views": 198,
+   "likes": 3
+  },
+  "QwVRv8NuuHA": {
+   "views": 756,
+   "likes": 2
+  },
+  "c8m5coipBHM": {
+   "views": 875,
    "likes": 3
   }
  },
@@ -2034,6 +2071,24 @@
   "i5199235",
   "i975196",
   "v241",
-  "v279935"
+  "v279935",
+  "i4001090",
+  "i5310365",
+  "i6327182",
+  "i67488",
+  "v214592",
+  "v335106",
+  "i8576777",
+  "v141858",
+  "v177061",
+  "v227212",
+  "v4122",
+  "v8852",
+  "i4662134",
+  "i74073",
+  "i9558466",
+  "v121129",
+  "v13370",
+  "v270539"
  ]
 }
