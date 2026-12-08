@@ -178,7 +178,10 @@
   "744fHerowJ4",
   "7ch2Wg28R-w",
   "5lCWqEFVzbY",
-  "ZWSvHBG7X0w"
+  "ZWSvHBG7X0w",
+  "ij1OCs04vQQ",
+  "eb8x2tz_pgc",
+  "31kyER-8dak"
  ],
  "published": [
   {
@@ -1396,6 +1399,30 @@
    "source_channel": "minutephysics",
    "category": "how-it-works",
    "publish_at": "2026-12-08T19:46:00Z"
+  },
+  {
+   "video_id": "H6K7Zq71EaY",
+   "title": "لماذا لا تذوب البراكين تحت الأرض؟",
+   "source": "ij1OCs04vQQ",
+   "source_channel": "SciShow",
+   "category": "earth",
+   "publish_at": "2026-12-09T07:47:00Z"
+  },
+  {
+   "video_id": "WSJMA1DGKeE",
+   "title": "كيف ترى الجسيمات الشبحية أسرار الكون الخفية؟",
+   "source": "eb8x2tz_pgc",
+   "source_channel": "PBS Space Time",
+   "category": "space",
+   "publish_at": "2026-12-09T14:19:00Z"
+  },
+  {
+   "video_id": "Z5R2u-9PW8U",
+   "title": "ماذا سيحدث لو انطلق قطار بسرعة الضوء؟",
+   "source": "31kyER-8dak",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-09T19:31:00Z"
   }
  ],
  "fails": {
@@ -1501,7 +1528,7 @@
    "likes": 0
   },
   "5hp-xVxT56k": {
-   "views": 6,
+   "views": 8,
    "likes": 0
   },
   "FYSBGJ6eQb8": {
@@ -1605,7 +1632,7 @@
    "likes": 16
   },
   "mCT-EWUa7cQ": {
-   "views": 141,
+   "views": 142,
    "likes": 2
   },
   "byd_eHW-xe0": {
@@ -1621,7 +1648,7 @@
    "likes": 0
   },
   "UTDnyb8h3Ds": {
-   "views": 906,
+   "views": 907,
    "likes": 13
   },
   "OJ1vnFEHwPU": {
@@ -1809,7 +1836,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 57,
+   "views": 59,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -1857,11 +1884,11 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 982,
+   "views": 984,
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 42,
+   "views": 43,
    "likes": 0
   },
   "X9qH6nt5KD0": {
@@ -1897,15 +1924,15 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 719,
+   "views": 722,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
-   "views": 2,
+   "views": 3,
    "likes": 0
   },
   "UW6nvdXT-1Q": {
-   "views": 18,
+   "views": 19,
    "likes": 0
   },
   "R1BowVcP1G4": {
@@ -1913,7 +1940,7 @@
    "likes": 0
   },
   "rh_xAvJmorc": {
-   "views": 394,
+   "views": 395,
    "likes": 7
   },
   "qfZJB22BBZg": {
@@ -1941,7 +1968,7 @@
    "likes": 1
   },
   "klaea737ltE": {
-   "views": 2,
+   "views": 4,
    "likes": 0
   },
   "Y_bXLdr7UcI": {
@@ -1953,7 +1980,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 957,
+   "views": 959,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -1969,20 +1996,24 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 756,
+   "views": 757,
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 879,
+   "views": 880,
    "likes": 3
   },
   "XrcqxW8fbo8": {
-   "views": 23,
+   "views": 24,
    "likes": 0
   },
   "kyjdTnfysQ8": {
    "views": 698,
    "likes": 4
+  },
+  "-T5lg06ziPc": {
+   "views": 285,
+   "likes": 2
   }
  },
  "used_visuals": [
@@ -2097,6 +2128,24 @@
   "i9558466",
   "v121129",
   "v13370",
-  "v270539"
+  "v270539",
+  "i164847",
+  "i1784292",
+  "i219984",
+  "v297815",
+  "v351",
+  "v3959",
+  "i3672073",
+  "i89467",
+  "v21657",
+  "v24623",
+  "v33154",
+  "v5205",
+  "i2278277",
+  "i559641",
+  "i565645",
+  "i8669738",
+  "v20285",
+  "v891"
  ]
 }
