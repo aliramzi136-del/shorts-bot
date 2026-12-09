@@ -181,7 +181,10 @@
   "ZWSvHBG7X0w",
   "ij1OCs04vQQ",
   "eb8x2tz_pgc",
-  "31kyER-8dak"
+  "31kyER-8dak",
+  "jAt4skjC6ks",
+  "QXXqSh5qAuA",
+  "w6229Ivy_Lo"
  ],
  "published": [
   {
@@ -1423,6 +1426,30 @@
    "source_channel": "minutephysics",
    "category": "physics",
    "publish_at": "2026-12-09T19:31:00Z"
+  },
+  {
+   "video_id": "GxmOPMaEApw",
+   "title": "كيف تفقس المخلوقات بيضها في قاع المحيط المظلم؟",
+   "source": "jAt4skjC6ks",
+   "source_channel": "BBC Earth",
+   "category": "animals",
+   "publish_at": "2026-12-10T08:10:00Z"
+  },
+  {
+   "video_id": "39CXSV-whIs",
+   "title": "ماذا لو اختفت المادة المظلمة من الكون؟",
+   "source": "QXXqSh5qAuA",
+   "source_channel": "minutephysics",
+   "category": "space",
+   "publish_at": "2026-12-10T14:24:00Z"
+  },
+  {
+   "video_id": "1s4Ra5Oq-rk",
+   "title": "كيف يساوي مجموع كل الأرقام الموجبة عدداً سالباً؟",
+   "source": "w6229Ivy_Lo",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2026-12-10T19:38:00Z"
   }
  ],
  "fails": {
@@ -1436,7 +1463,8 @@
   "LiAAayT_v84": 1,
   "_vR9j223Kiw": 1,
   "5kjAhcr6-ro": 1,
-  "eb8x2tz_pgc": 1
+  "eb8x2tz_pgc": 1,
+  "c9XpGXEA-bI": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -1604,15 +1632,15 @@
    "likes": 1
   },
   "TF21XGJz5Ro": {
-   "views": 7,
+   "views": 8,
    "likes": 0
   },
   "a8MooodYenk": {
-   "views": 286,
+   "views": 287,
    "likes": 5
   },
   "FtrlHDo7xlM": {
-   "views": 87,
+   "views": 88,
    "likes": 0
   },
   "75KCUdxZMiQ": {
@@ -1648,7 +1676,7 @@
    "likes": 0
   },
   "UTDnyb8h3Ds": {
-   "views": 907,
+   "views": 908,
    "likes": 13
   },
   "OJ1vnFEHwPU": {
@@ -1684,7 +1712,7 @@
    "likes": 0
   },
   "tS3FuGsb6Bk": {
-   "views": 972,
+   "views": 973,
    "likes": 7
   },
   "w0I26lLFsGk": {
@@ -1708,7 +1736,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 919,
+   "views": 920,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -1776,7 +1804,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 290,
+   "views": 291,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -1820,7 +1848,7 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 37,
+   "views": 38,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -1836,7 +1864,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 60,
+   "views": 61,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -1884,11 +1912,11 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 984,
+   "views": 986,
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 43,
+   "views": 45,
    "likes": 1
   },
   "X9qH6nt5KD0": {
@@ -1924,7 +1952,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 724,
+   "views": 725,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -1932,7 +1960,7 @@
    "likes": 0
   },
   "UW6nvdXT-1Q": {
-   "views": 19,
+   "views": 20,
    "likes": 0
   },
   "R1BowVcP1G4": {
@@ -1940,7 +1968,7 @@
    "likes": 0
   },
   "rh_xAvJmorc": {
-   "views": 397,
+   "views": 399,
    "likes": 7
   },
   "qfZJB22BBZg": {
@@ -1948,7 +1976,7 @@
    "likes": 0
   },
   "cG6gX5QbVeA": {
-   "views": 36,
+   "views": 37,
    "likes": 0
   },
   "2RV8je-UF0c": {
@@ -1968,7 +1996,7 @@
    "likes": 1
   },
   "klaea737ltE": {
-   "views": 4,
+   "views": 5,
    "likes": 0
   },
   "Y_bXLdr7UcI": {
@@ -1996,15 +2024,15 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 758,
+   "views": 759,
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 884,
+   "views": 885,
    "likes": 3
   },
   "XrcqxW8fbo8": {
-   "views": 24,
+   "views": 27,
    "likes": 0
   },
   "kyjdTnfysQ8": {
@@ -2012,12 +2040,20 @@
    "likes": 4
   },
   "-T5lg06ziPc": {
-   "views": 285,
+   "views": 286,
    "likes": 2
   },
   "H9RyQY8n4tQ": {
    "views": 743,
    "likes": 4
+  },
+  "lKBlvUICoSI": {
+   "views": 69,
+   "likes": 1
+  },
+  "qTOtma8mFnQ": {
+   "views": 505,
+   "likes": 2
   }
  },
  "used_visuals": [
@@ -2150,6 +2186,26 @@
   "i565645",
   "i8669738",
   "v20285",
-  "v891"
+  "v891",
+  "i3232758",
+  "i4497496",
+  "i7320516",
+  "i794464",
+  "v285661",
+  "v384401",
+  "v3957",
+  "i10427641",
+  "i11176",
+  "v10",
+  "v12",
+  "v271781",
+  "v27770",
+  "v6797",
+  "i2228507",
+  "i345541",
+  "i8057248",
+  "v150865",
+  "v43027",
+  "v5088"
  ]
 }
