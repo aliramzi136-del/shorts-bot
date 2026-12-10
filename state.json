@@ -184,7 +184,10 @@
   "31kyER-8dak",
   "jAt4skjC6ks",
   "QXXqSh5qAuA",
-  "w6229Ivy_Lo"
+  "w6229Ivy_Lo",
+  "5qYRfCnIITk",
+  "sQUILVdbo4Y",
+  "gen:c2dcdf2cb4"
  ],
  "published": [
   {
@@ -1450,6 +1453,22 @@
    "source_channel": "PBS Space Time",
    "category": "physics",
    "publish_at": "2026-12-10T19:38:00Z"
+  },
+  {
+   "video_id": "3f1vxvlUQks",
+   "title": "كيف تدرك عيوننا العالم من حولنا؟",
+   "source": "5qYRfCnIITk",
+   "source_channel": "minutephysics",
+   "category": "how-it-works",
+   "publish_at": "2026-12-11T08:17:00Z"
+  },
+  {
+   "video_id": "8vb8uKKOLJQ",
+   "title": "لماذا يتمدد الكون بسرعة ترعب العلماء؟",
+   "source": "sQUILVdbo4Y",
+   "source_channel": "PBS Space Time",
+   "category": "space",
+   "publish_at": "2026-12-11T14:01:00Z"
   }
  ],
  "fails": {
@@ -1464,7 +1483,10 @@
   "_vR9j223Kiw": 1,
   "5kjAhcr6-ro": 1,
   "eb8x2tz_pgc": 1,
-  "c9XpGXEA-bI": 1
+  "c9XpGXEA-bI": 1,
+  "gen:479ee20efe": 1,
+  "gen:5b0936a0f2": 1,
+  "gen:92f1706e29": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -1704,11 +1726,11 @@
    "likes": 0
   },
   "-ft1YrJXmYI": {
-   "views": 423,
+   "views": 424,
    "likes": 6
   },
   "t_InIykU0Rk": {
-   "views": 11,
+   "views": 12,
    "likes": 0
   },
   "tS3FuGsb6Bk": {
@@ -1856,7 +1878,7 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 505,
+   "views": 506,
    "likes": 5
   },
   "RgflHWYYePU": {
@@ -1900,7 +1922,7 @@
    "likes": 0
   },
   "jhRXH2oaM34": {
-   "views": 33,
+   "views": 34,
    "likes": 0
   },
   "P_OMV1ECZyw": {
@@ -1912,7 +1934,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 987,
+   "views": 988,
    "likes": 18
   },
   "0upEWUse1Qs": {
@@ -1960,11 +1982,11 @@
    "likes": 0
   },
   "UW6nvdXT-1Q": {
-   "views": 20,
+   "views": 24,
    "likes": 0
   },
   "R1BowVcP1G4": {
-   "views": 10,
+   "views": 11,
    "likes": 0
   },
   "rh_xAvJmorc": {
@@ -1976,7 +1998,7 @@
    "likes": 0
   },
   "cG6gX5QbVeA": {
-   "views": 38,
+   "views": 41,
    "likes": 0
   },
   "2RV8je-UF0c": {
@@ -1996,7 +2018,7 @@
    "likes": 1
   },
   "klaea737ltE": {
-   "views": 6,
+   "views": 8,
    "likes": 0
   },
   "Y_bXLdr7UcI": {
@@ -2008,7 +2030,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 959,
+   "views": 963,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -2028,11 +2050,11 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 885,
+   "views": 886,
    "likes": 3
   },
   "XrcqxW8fbo8": {
-   "views": 29,
+   "views": 30,
    "likes": 0
   },
   "kyjdTnfysQ8": {
@@ -2062,6 +2084,14 @@
   "U_WbgeN_kS4": {
    "views": 75,
    "likes": 3
+  },
+  "Qd2k-z1egnM": {
+   "views": 71,
+   "likes": 0
+  },
+  "hBGwW603hyc": {
+   "views": 481,
+   "likes": 9
   }
  },
  "used_visuals": [
@@ -2214,6 +2244,20 @@
   "i8057248",
   "v150865",
   "v43027",
-  "v5088"
+  "v5088",
+  "i1867381",
+  "i2852016",
+  "i2925471",
+  "v159310",
+  "v16530",
+  "v2709",
+  "v55990",
+  "i10412513",
+  "v127432",
+  "v139586",
+  "v15795",
+  "v18492",
+  "v36471",
+  "v581"
  ]
 }
