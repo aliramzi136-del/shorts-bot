@@ -188,7 +188,10 @@
   "5qYRfCnIITk",
   "sQUILVdbo4Y",
   "gen:c2dcdf2cb4",
-  "M5WZ_7XjGP8"
+  "M5WZ_7XjGP8",
+  "xgFKxFX3IwY",
+  "FSwND7rvjpo",
+  "c9XpGXEA-bI"
  ],
  "published": [
   {
@@ -1478,6 +1481,30 @@
    "source_channel": "PBS Space Time",
    "category": "space",
    "publish_at": "2026-12-11T19:31:00Z"
+  },
+  {
+   "video_id": "KsQOyDiNx18",
+   "title": "هل القمر كوكب حقا وليس مجرد تابع للأرض؟",
+   "source": "xgFKxFX3IwY",
+   "source_channel": "minutephysics",
+   "category": "space",
+   "publish_at": "2026-12-12T08:16:00Z"
+  },
+  {
+   "video_id": "WKhQP6LyjvA",
+   "title": "هل يمكننا تحريك نظامنا الشمسي بالكامل؟",
+   "source": "FSwND7rvjpo",
+   "source_channel": "PBS Space Time",
+   "category": "space",
+   "publish_at": "2026-12-12T14:02:00Z"
+  },
+  {
+   "video_id": "Uaac-fCudDk",
+   "title": "هل تتخيل أن الحيوانات تخوض حروباً استراتيجية للبقاء؟",
+   "source": "c9XpGXEA-bI",
+   "source_channel": "BBC Earth",
+   "category": "animals",
+   "publish_at": "2026-12-12T19:15:00Z"
   }
  ],
  "fails": {
@@ -1707,7 +1734,7 @@
    "likes": 0
   },
   "UTDnyb8h3Ds": {
-   "views": 908,
+   "views": 912,
    "likes": 13
   },
   "OJ1vnFEHwPU": {
@@ -1763,7 +1790,7 @@
    "likes": 0
   },
   "K0WF4L8jhvQ": {
-   "views": 113,
+   "views": 114,
    "likes": 0
   },
   "Dvi1FfTOfic": {
@@ -1815,7 +1842,7 @@
    "likes": 0
   },
   "QpigAnl-qU0": {
-   "views": 8,
+   "views": 12,
    "likes": 0
   },
   "m872hdiSl1I": {
@@ -1891,11 +1918,11 @@
    "likes": 5
   },
   "RgflHWYYePU": {
-   "views": 1029,
+   "views": 1030,
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 61,
+   "views": 62,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -1943,7 +1970,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 988,
+   "views": 989,
    "likes": 18
   },
   "0upEWUse1Qs": {
@@ -1951,7 +1978,7 @@
    "likes": 1
   },
   "X9qH6nt5KD0": {
-   "views": 4,
+   "views": 6,
    "likes": 0
   },
   "eShK-5dpblE": {
@@ -1959,7 +1986,7 @@
    "likes": 0
   },
   "vRJkIO_hOmY": {
-   "views": 921,
+   "views": 922,
    "likes": 10
   },
   "7pakMDj3fkc": {
@@ -1991,7 +2018,7 @@
    "likes": 0
   },
   "UW6nvdXT-1Q": {
-   "views": 24,
+   "views": 28,
    "likes": 0
   },
   "R1BowVcP1G4": {
@@ -2007,7 +2034,7 @@
    "likes": 0
   },
   "cG6gX5QbVeA": {
-   "views": 41,
+   "views": 42,
    "likes": 0
   },
   "2RV8je-UF0c": {
@@ -2031,7 +2058,7 @@
    "likes": 0
   },
   "Y_bXLdr7UcI": {
-   "views": 4,
+   "views": 5,
    "likes": 0
   },
   "0mC98yHWctY": {
@@ -2055,7 +2082,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 763,
+   "views": 769,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2079,11 +2106,11 @@
    "likes": 4
   },
   "lKBlvUICoSI": {
-   "views": 69,
+   "views": 71,
    "likes": 1
   },
   "qTOtma8mFnQ": {
-   "views": 505,
+   "views": 507,
    "likes": 2
   },
   "Mdhkd62VBX8": {
@@ -2095,15 +2122,23 @@
    "likes": 3
   },
   "Qd2k-z1egnM": {
-   "views": 71,
+   "views": 72,
    "likes": 0
   },
   "hBGwW603hyc": {
-   "views": 504,
+   "views": 505,
    "likes": 9
   },
   "1dHR4Sz2CRw": {
-   "views": 51,
+   "views": 52,
+   "likes": 0
+  },
+  "H6K7Zq71EaY": {
+   "views": 54,
+   "likes": 0
+  },
+  "WSJMA1DGKeE": {
+   "views": 62,
    "likes": 0
   }
  },
@@ -2277,6 +2312,26 @@
   "v183842",
   "v204204",
   "v6933",
-  "v69826"
+  "v69826",
+  "i11608",
+  "i1415723",
+  "i4106766",
+  "i4416194",
+  "i6069115",
+  "v216035",
+  "v72540",
+  "i2638404",
+  "i4055838",
+  "i4509194",
+  "i6816102",
+  "i8175062",
+  "v15299",
+  "i1990566",
+  "i2694561",
+  "i3576031",
+  "i450854",
+  "i5942468",
+  "v142043",
+  "v263734"
  ]
 }
