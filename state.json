@@ -191,7 +191,12 @@
   "M5WZ_7XjGP8",
   "xgFKxFX3IwY",
   "FSwND7rvjpo",
-  "c9XpGXEA-bI"
+  "c9XpGXEA-bI",
+  "R2G8Xy6hiyg",
+  "eXZjrsj-3a4",
+  "0fV8kYoGDNM",
+  "gen:e7f8109f85",
+  "gen:97e7c5c8e6"
  ],
  "published": [
   {
@@ -1505,6 +1510,30 @@
    "source_channel": "BBC Earth",
    "category": "animals",
    "publish_at": "2026-12-12T19:15:00Z"
+  },
+  {
+   "video_id": "i7pfmLzMtOE",
+   "title": "ماذا لو كان الكون مجرد معزوفة موسيقية؟",
+   "source": "eXZjrsj-3a4",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2026-12-13T08:17:00Z"
+  },
+  {
+   "video_id": "AEL_2zPQYpo",
+   "title": "هل يمكنك كسر سرعة الضوء داخل مركبة فضائية؟",
+   "source": "0fV8kYoGDNM",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-13T14:08:00Z"
+  },
+  {
+   "video_id": "ojs6t5cNAIU",
+   "title": "كيف تنجو الأنقليس الكهربائية من صعقتها القاتلة؟",
+   "source": "gen:97e7c5c8e6",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-13T19:52:00Z"
   }
  ],
  "fails": {
@@ -1566,7 +1595,7 @@
    "likes": 0
   },
   "TbQfmmiLTH8": {
-   "views": 24,
+   "views": 25,
    "likes": 0
   },
   "sG6rbsO0W2c": {
@@ -1678,7 +1707,7 @@
    "likes": 0
   },
   "Ymp0QJvKke8": {
-   "views": 157,
+   "views": 159,
    "likes": 2
   },
   "H6rmI9-F9E4": {
@@ -1918,7 +1947,7 @@
    "likes": 5
   },
   "RgflHWYYePU": {
-   "views": 1030,
+   "views": 1031,
    "likes": 7
   },
   "EeCCP2l-aA4": {
@@ -1926,7 +1955,7 @@
    "likes": 1
   },
   "pZi8WEeOngY": {
-   "views": 9,
+   "views": 10,
    "likes": 0
   },
   "8ouAdqAQWCg": {
@@ -2082,7 +2111,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 770,
+   "views": 771,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2142,20 +2171,19 @@
    "likes": 0
   },
   "Z5R2u-9PW8U": {
-   "views": 944,
+   "views": 948,
    "likes": 14
+  },
+  "GxmOPMaEApw": {
+   "views": 38,
+   "likes": 0
+  },
+  "39CXSV-whIs": {
+   "views": 132,
+   "likes": 1
   }
  },
  "used_visuals": [
-  "i164899",
-  "i4451281",
-  "i79836",
-  "i8199770",
-  "v1890",
-  "v191024",
-  "i1635657",
-  "i3416516",
-  "i4611645",
   "i69584",
   "v27477",
   "v995",
@@ -2336,6 +2364,25 @@
   "i450854",
   "i5942468",
   "v142043",
-  "v263734"
+  "v263734",
+  "i2830670",
+  "i7062243",
+  "i7553962",
+  "i8258264",
+  "v42586",
+  "v64814",
+  "i11171",
+  "i370563",
+  "i4591096",
+  "i4651185",
+  "i498748",
+  "i7520535",
+  "v82659",
+  "i4535320",
+  "i5265096",
+  "v216058",
+  "v36436",
+  "v73552",
+  "v91633"
  ]
 }
