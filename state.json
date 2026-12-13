@@ -199,7 +199,8 @@
   "gen:97e7c5c8e6",
   "sEQvDbyFNbo",
   "4YvnVJRlQQs",
-  "gen:c584029762"
+  "gen:c584029762",
+  "dLtRtdg67PU"
  ],
  "published": [
   {
@@ -1553,6 +1554,14 @@
    "source_channel": "AI-ideas",
    "category": "earth",
    "publish_at": "2026-12-14T13:35:00Z"
+  },
+  {
+   "video_id": "9oaK4uLJwJ0",
+   "title": "لماذا يجعلك التسارع في الفضاء أبطأ؟",
+   "source": "dLtRtdg67PU",
+   "source_channel": "minutephysics",
+   "category": "space",
+   "publish_at": "2026-12-14T19:47:00Z"
   }
  ],
  "fails": {
@@ -1712,7 +1721,7 @@
    "likes": 8
   },
   "zv2Cjt4u56E": {
-   "views": 1010,
+   "views": 1011,
    "likes": 12
   },
   "jA4AaYi29L8": {
@@ -2140,7 +2149,7 @@
    "likes": 3
   },
   "XrcqxW8fbo8": {
-   "views": 35,
+   "views": 36,
    "likes": 0
   },
   "kyjdTnfysQ8": {
@@ -2212,18 +2221,11 @@
    "likes": 3
   },
   "8vb8uKKOLJQ": {
-   "views": 39,
+   "views": 42,
    "likes": 4
   }
  },
  "used_visuals": [
-  "i906166",
-  "v24902",
-  "i2101486",
-  "i2191719",
-  "i7768168",
-  "v27238",
-  "v5192",
   "v6044",
   "i2089802",
   "i2141120",
@@ -2416,6 +2418,13 @@
   "i8617098",
   "v126545",
   "v214619",
-  "v72344"
+  "v72344",
+  "v103053",
+  "v126832",
+  "v143014",
+  "v145682",
+  "v226200",
+  "v37713",
+  "v5715"
  ]
 }
