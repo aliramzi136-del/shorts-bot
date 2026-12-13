@@ -196,7 +196,10 @@
   "eXZjrsj-3a4",
   "0fV8kYoGDNM",
   "gen:e7f8109f85",
-  "gen:97e7c5c8e6"
+  "gen:97e7c5c8e6",
+  "sEQvDbyFNbo",
+  "4YvnVJRlQQs",
+  "gen:c584029762"
  ],
  "published": [
   {
@@ -1534,6 +1537,22 @@
    "source_channel": "AI-ideas",
    "category": "animals",
    "publish_at": "2026-12-13T19:52:00Z"
+  },
+  {
+   "video_id": "ivlBJhv3DZ4",
+   "title": "لماذا يصعب التحكم في السيارة عند الرجوع للخلف؟",
+   "source": "sEQvDbyFNbo",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-14T07:46:00Z"
+  },
+  {
+   "video_id": "fiWd1rJ_OA8",
+   "title": "لماذا تنحني الأنهار ولا تسير في خط مستقيم؟",
+   "source": "gen:c584029762",
+   "source_channel": "AI-ideas",
+   "category": "earth",
+   "publish_at": "2026-12-14T13:35:00Z"
   }
  ],
  "fails": {
@@ -1551,7 +1570,9 @@
   "c9XpGXEA-bI": 1,
   "gen:479ee20efe": 1,
   "gen:5b0936a0f2": 1,
-  "gen:92f1706e29": 1
+  "gen:92f1706e29": 1,
+  "M-S04VTdbGU": 1,
+  "gen:b40f751d35": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -1903,7 +1924,7 @@
    "likes": 3
   },
   "umOrattVtWg": {
-   "views": 955,
+   "views": 957,
    "likes": 16
   },
   "sR5St6YFUKA": {
@@ -1951,7 +1972,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 62,
+   "views": 63,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2003,7 +2024,7 @@
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 45,
+   "views": 46,
    "likes": 1
   },
   "X9qH6nt5KD0": {
@@ -2039,7 +2060,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 732,
+   "views": 734,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2163,11 +2184,11 @@
    "likes": 0
   },
   "H6K7Zq71EaY": {
-   "views": 54,
+   "views": 55,
    "likes": 0
   },
   "WSJMA1DGKeE": {
-   "views": 65,
+   "views": 66,
    "likes": 0
   },
   "Z5R2u-9PW8U": {
@@ -2185,23 +2206,17 @@
   "1s4Ra5Oq-rk": {
    "views": 72,
    "likes": 0
+  },
+  "3f1vxvlUQks": {
+   "views": 505,
+   "likes": 3
+  },
+  "8vb8uKKOLJQ": {
+   "views": 39,
+   "likes": 4
   }
  },
  "used_visuals": [
-  "i69584",
-  "v27477",
-  "v995",
-  "i1177291",
-  "i1276384",
-  "i63190",
-  "v10448",
-  "v21168",
-  "v496",
-  "i4839056",
-  "i5310424",
-  "i63099",
-  "i634572",
-  "i8265114",
   "i906166",
   "v24902",
   "i2101486",
@@ -2387,6 +2402,20 @@
   "v216058",
   "v36436",
   "v73552",
-  "v91633"
+  "v91633",
+  "i112387",
+  "i5303864",
+  "i8891625",
+  "v1101",
+  "v133698",
+  "v3584",
+  "v44718",
+  "i2116869",
+  "i3271579",
+  "i5281668",
+  "i8617098",
+  "v126545",
+  "v214619",
+  "v72344"
  ]
 }
