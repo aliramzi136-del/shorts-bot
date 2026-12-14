@@ -200,7 +200,10 @@
   "sEQvDbyFNbo",
   "4YvnVJRlQQs",
   "gen:c584029762",
-  "dLtRtdg67PU"
+  "dLtRtdg67PU",
+  "mkxTZFecvJU",
+  "A_5xGnBny0k",
+  "UBs88us0kyY"
  ],
  "published": [
   {
@@ -1562,6 +1565,30 @@
    "source_channel": "minutephysics",
    "category": "space",
    "publish_at": "2026-12-14T19:47:00Z"
+  },
+  {
+   "video_id": "gj_3BOMJvi8",
+   "title": "هل نحن نقيس الوقت بشكل خاطئ؟",
+   "source": "mkxTZFecvJU",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2026-12-15T08:17:00Z"
+  },
+  {
+   "video_id": "GSY1x_BGkhQ",
+   "title": "كيف تختفي طائرات العملاق المعدني عن الرادار تماما؟",
+   "source": "A_5xGnBny0k",
+   "source_channel": "Veritasium",
+   "category": "physics",
+   "publish_at": "2026-12-15T13:43:00Z"
+  },
+  {
+   "video_id": "DkBVEtxS7eQ",
+   "title": "لماذا تتحرك أوتار الجيتار بشكل مثلث وليس موجياً؟",
+   "source": "UBs88us0kyY",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-15T19:09:00Z"
   }
  ],
  "fails": {
@@ -1853,7 +1880,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 920,
+   "views": 921,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -1965,7 +1992,7 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 38,
+   "views": 39,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -2125,7 +2152,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 963,
+   "views": 964,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -2145,7 +2172,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 888,
+   "views": 889,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2161,7 +2188,7 @@
    "likes": 2
   },
   "H9RyQY8n4tQ": {
-   "views": 744,
+   "views": 745,
    "likes": 4
   },
   "lKBlvUICoSI": {
@@ -2193,7 +2220,7 @@
    "likes": 0
   },
   "H6K7Zq71EaY": {
-   "views": 55,
+   "views": 56,
    "likes": 0
   },
   "WSJMA1DGKeE": {
@@ -2217,7 +2244,7 @@
    "likes": 0
   },
   "3f1vxvlUQks": {
-   "views": 505,
+   "views": 508,
    "likes": 3
   },
   "8vb8uKKOLJQ": {
@@ -2227,29 +2254,17 @@
   "sRwXpjD5fjw": {
    "views": 26,
    "likes": 0
+  },
+  "KsQOyDiNx18": {
+   "views": 174,
+   "likes": 4
+  },
+  "WKhQP6LyjvA": {
+   "views": 24,
+   "likes": 0
   }
  },
  "used_visuals": [
-  "v6044",
-  "i2089802",
-  "i2141120",
-  "i2589863",
-  "i4564713",
-  "i4767275",
-  "i570216",
-  "v1651",
-  "i2181689",
-  "i316685",
-  "i4316464",
-  "i5276147",
-  "i660669",
-  "v204206",
-  "v76132",
-  "i10386758",
-  "i10446119",
-  "i2072907",
-  "i4099455",
-  "v127621",
   "v49076",
   "i138895",
   "i1599527",
@@ -2429,6 +2444,26 @@
   "v145682",
   "v226200",
   "v37713",
-  "v5715"
+  "v5715",
+  "i10528056",
+  "i1336664",
+  "i1489042",
+  "i2657140",
+  "i3655003",
+  "i6536782",
+  "v55759",
+  "i175521",
+  "i2816457",
+  "i63014",
+  "v142363",
+  "v54919",
+  "v55933",
+  "v71745",
+  "i10119351",
+  "i1276384",
+  "i2141120",
+  "i4542700",
+  "v21223",
+  "v5058"
  ]
 }
