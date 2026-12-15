@@ -203,7 +203,12 @@
   "dLtRtdg67PU",
   "mkxTZFecvJU",
   "A_5xGnBny0k",
-  "UBs88us0kyY"
+  "UBs88us0kyY",
+  "C7NEj5te4L4",
+  "TM8JhXsPYTo",
+  "8wDha-G35KA",
+  "M-S04VTdbGU",
+  "gen:f783dd52c5"
  ],
  "published": [
   {
@@ -1589,6 +1594,30 @@
    "source_channel": "minutephysics",
    "category": "physics",
    "publish_at": "2026-12-15T19:09:00Z"
+  },
+  {
+   "video_id": "8JIQEXqB_FY",
+   "title": "أين يختبئ البعد الرابع حقا؟",
+   "source": "TM8JhXsPYTo",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-16T08:03:00Z"
+  },
+  {
+   "video_id": "khNbFJpSBog",
+   "title": "هل يمكن للفيزياء التنبؤ بمستقبلك بدقة؟",
+   "source": "8wDha-G35KA",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-16T13:57:00Z"
+  },
+  {
+   "video_id": "FYK7TKrfCx8",
+   "title": "لماذا تتجعد أصابعك في الماء؟",
+   "source": "gen:f783dd52c5",
+   "source_channel": "AI-ideas",
+   "category": "human-body",
+   "publish_at": "2026-12-16T19:49:00Z"
   }
  ],
  "fails": {
@@ -1740,7 +1769,7 @@
    "likes": 0
   },
   "ypVxqzjZoqw": {
-   "views": 1029,
+   "views": 1030,
    "likes": 6
   },
   "RJgVu7LYdtM": {
@@ -2192,7 +2221,7 @@
    "likes": 4
   },
   "lKBlvUICoSI": {
-   "views": 71,
+   "views": 72,
    "likes": 1
   },
   "qTOtma8mFnQ": {
@@ -2269,25 +2298,6 @@
   }
  },
  "used_visuals": [
-  "v49076",
-  "i138895",
-  "i1599527",
-  "i1886582",
-  "i457251",
-  "v218364",
-  "v252809",
-  "v383541",
-  "i10489603",
-  "i1664805",
-  "i1851643",
-  "i6362616",
-  "i7858482",
-  "v18390",
-  "i4782800",
-  "i5911371",
-  "i67737",
-  "v243156",
-  "v4",
   "v41714",
   "v5",
   "i10233281",
@@ -2468,6 +2478,25 @@
   "i2141120",
   "i4542700",
   "v21223",
-  "v5058"
+  "v5058",
+  "i2440982",
+  "i4375059",
+  "v151868",
+  "v25168",
+  "v65959",
+  "v81185",
+  "i5410078",
+  "i6141440",
+  "v107019",
+  "v178908",
+  "v245930",
+  "v306248",
+  "v96772",
+  "i3267701",
+  "i4286600",
+  "i5971598",
+  "v324685",
+  "v4360",
+  "v5461"
  ]
 }
