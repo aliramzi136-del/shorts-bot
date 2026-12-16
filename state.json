@@ -208,7 +208,10 @@
   "TM8JhXsPYTo",
   "8wDha-G35KA",
   "M-S04VTdbGU",
-  "gen:f783dd52c5"
+  "gen:f783dd52c5",
+  "qKMVnR4U33U",
+  "AlQcCMRiOnE",
+  "lZGyjR6Y9vw"
  ],
  "published": [
   {
@@ -1618,6 +1621,30 @@
    "source_channel": "AI-ideas",
    "category": "human-body",
    "publish_at": "2026-12-16T19:49:00Z"
+  },
+  {
+   "video_id": "JMzJIXkC-o0",
+   "title": "ما هي أبعد نقطة عن البشر على وجه الأرض؟",
+   "source": "qKMVnR4U33U",
+   "source_channel": "minutephysics",
+   "category": "earth",
+   "publish_at": "2026-12-17T07:57:00Z"
+  },
+  {
+   "video_id": "lGa9UkVbi7s",
+   "title": "ماذا كان يوجد قبل بداية الكون؟",
+   "source": "AlQcCMRiOnE",
+   "source_channel": "PBS Space Time",
+   "category": "space",
+   "publish_at": "2026-12-17T13:38:00Z"
+  },
+  {
+   "video_id": "KpqY_f5PeWg",
+   "title": "هل نراقب الفضاء بالتقنية الخاطئة؟",
+   "source": "lZGyjR6Y9vw",
+   "source_channel": "minutephysics",
+   "category": "space",
+   "publish_at": "2026-12-17T19:10:00Z"
   }
  ],
  "fails": {
@@ -2249,7 +2276,7 @@
    "likes": 0
   },
   "H6K7Zq71EaY": {
-   "views": 59,
+   "views": 61,
    "likes": 0
   },
   "WSJMA1DGKeE": {
@@ -2281,7 +2308,7 @@
    "likes": 4
   },
   "sRwXpjD5fjw": {
-   "views": 31,
+   "views": 33,
    "likes": 0
   },
   "KsQOyDiNx18": {
@@ -2310,24 +2337,6 @@
   }
  },
  "used_visuals": [
-  "v41714",
-  "v5",
-  "i10233281",
-  "i11015",
-  "i3513113",
-  "i5211338",
-  "i8509243",
-  "i8738135",
-  "i2126207",
-  "i3063614",
-  "i92968",
-  "v116447",
-  "v138113",
-  "v280210",
-  "i1703286",
-  "i4762324",
-  "i8145031",
-  "v137574",
   "v5665",
   "i1011738",
   "i1581774",
@@ -2509,6 +2518,24 @@
   "i5971598",
   "v324685",
   "v4360",
-  "v5461"
+  "v5461",
+  "i6482328",
+  "v1393",
+  "v238",
+  "v24368",
+  "v85523",
+  "v93443",
+  "i60598",
+  "i7246831",
+  "v25265",
+  "v293467",
+  "v44828",
+  "i505139",
+  "v121805",
+  "v129936",
+  "v133081",
+  "v216037",
+  "v228",
+  "v55202"
  ]
 }
