@@ -211,7 +211,10 @@
   "gen:f783dd52c5",
   "qKMVnR4U33U",
   "AlQcCMRiOnE",
-  "lZGyjR6Y9vw"
+  "lZGyjR6Y9vw",
+  "hq65Tpdx3-Q",
+  "OQ1oaTbHDVA",
+  "PTO0s8YQ49o"
  ],
  "published": [
   {
@@ -1645,6 +1648,30 @@
    "source_channel": "minutephysics",
    "category": "space",
    "publish_at": "2026-12-17T19:10:00Z"
+  },
+  {
+   "video_id": "D83rTqGEOlo",
+   "title": "لماذا يشبه الكون شبكة العنكبوت الضخمة؟",
+   "source": "hq65Tpdx3-Q",
+   "source_channel": "PBS Space Time",
+   "category": "space",
+   "publish_at": "2026-12-18T08:19:00Z"
+  },
+  {
+   "video_id": "XneznhRWCGg",
+   "title": "ماذا يحدث إذا لوينا أرق ذرة في العالم؟",
+   "source": "OQ1oaTbHDVA",
+   "source_channel": "SciShow",
+   "category": "physics",
+   "publish_at": "2026-12-18T13:35:00Z"
+  },
+  {
+   "video_id": "i1FdET1LXqE",
+   "title": "هل يمكن للثوريوم أن يحل أزمة الطاقة في العالم؟",
+   "source": "PTO0s8YQ49o",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-18T19:46:00Z"
   }
  ],
  "fails": {
@@ -1916,7 +1943,7 @@
    "likes": 7
   },
   "w0I26lLFsGk": {
-   "views": 821,
+   "views": 822,
    "likes": 5
   },
   "jFxbex6dCIc": {
@@ -1984,7 +2011,7 @@
    "likes": 0
   },
   "QpigAnl-qU0": {
-   "views": 13,
+   "views": 14,
    "likes": 0
   },
   "m872hdiSl1I": {
@@ -2064,7 +2091,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 65,
+   "views": 66,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2228,7 +2255,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 889,
+   "views": 890,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2336,34 +2363,19 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 983,
+   "views": 984,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
    "views": 552,
    "likes": 1
+  },
+  "9oaK4uLJwJ0": {
+   "views": 192,
+   "likes": 4
   }
  },
  "used_visuals": [
-  "v5665",
-  "i1011738",
-  "i1581774",
-  "i5199235",
-  "i975196",
-  "v241",
-  "v279935",
-  "i4001090",
-  "i5310365",
-  "i6327182",
-  "i67488",
-  "v214592",
-  "v335106",
-  "i8576777",
-  "v141858",
-  "v177061",
-  "v227212",
-  "v4122",
-  "v8852",
   "i4662134",
   "i74073",
   "i9558466",
@@ -2544,6 +2556,25 @@
   "v133081",
   "v216037",
   "v228",
-  "v55202"
+  "v55202",
+  "v1236",
+  "v18741",
+  "v198117",
+  "v223661",
+  "v225198",
+  "v6044",
+  "v6433",
+  "i2947068",
+  "i62911",
+  "v136149",
+  "v197486",
+  "v216098",
+  "v3459",
+  "i2134408",
+  "i217044",
+  "i2186689",
+  "i3145445",
+  "i5567461",
+  "i6494467"
  ]
 }
