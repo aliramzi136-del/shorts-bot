@@ -214,7 +214,10 @@
   "lZGyjR6Y9vw",
   "hq65Tpdx3-Q",
   "OQ1oaTbHDVA",
-  "PTO0s8YQ49o"
+  "PTO0s8YQ49o",
+  "e1zyr9K03c0",
+  "kzfXBenNxeA",
+  "gen:7aded881b2"
  ],
  "published": [
   {
@@ -1672,6 +1675,30 @@
    "source_channel": "minutephysics",
    "category": "physics",
    "publish_at": "2026-12-18T19:46:00Z"
+  },
+  {
+   "video_id": "ZdWd3XGSnsE",
+   "title": "كيف يقتل الثقب الأسود مجرته؟",
+   "source": "e1zyr9K03c0",
+   "source_channel": "PBS Space Time",
+   "category": "space",
+   "publish_at": "2026-12-19T08:10:00Z"
+  },
+  {
+   "video_id": "_YiguEOAwYs",
+   "title": "لماذا تم تغيير تصنيف الكويكبات في النظام الشمسي؟",
+   "source": "kzfXBenNxeA",
+   "source_channel": "minutephysics",
+   "category": "space",
+   "publish_at": "2026-12-19T14:18:00Z"
+  },
+  {
+   "video_id": "OS3o1OnZ3yU",
+   "title": "لماذا تتجمد المياه الساخنة أسرع أحياناً؟",
+   "source": "gen:7aded881b2",
+   "source_channel": "AI-ideas",
+   "category": "physics",
+   "publish_at": "2026-12-19T19:35:00Z"
   }
  ],
  "fails": {
@@ -1751,7 +1778,7 @@
    "likes": 0
   },
   "-HVFkXcEAR8": {
-   "views": 19,
+   "views": 21,
    "likes": 0
   },
   "-wPBMBUqXtM": {
@@ -1843,7 +1870,7 @@
    "likes": 0
   },
   "fWRpXh5qPYE": {
-   "views": 106,
+   "views": 107,
    "likes": 0
   },
   "Ymp0QJvKke8": {
@@ -1855,7 +1882,7 @@
    "likes": 1
   },
   "9JTVvECOgGw": {
-   "views": 26,
+   "views": 27,
    "likes": 1
   },
   "TF21XGJz5Ro": {
@@ -1971,7 +1998,7 @@
    "likes": 8
   },
   "-1pxPZ4rBjo": {
-   "views": 101,
+   "views": 104,
    "likes": 1
   },
   "lDsNbdFZAYw": {
@@ -2083,7 +2110,7 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 506,
+   "views": 507,
    "likes": 5
   },
   "RgflHWYYePU": {
@@ -2091,7 +2118,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 66,
+   "views": 68,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2139,7 +2166,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 989,
+   "views": 990,
    "likes": 18
   },
   "0upEWUse1Qs": {
@@ -2179,7 +2206,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 736,
+   "views": 738,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2235,7 +2262,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 965,
+   "views": 966,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -2251,7 +2278,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 775,
+   "views": 776,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2363,11 +2390,11 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 986,
+   "views": 987,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
-   "views": 552,
+   "views": 553,
    "likes": 1
   },
   "9oaK4uLJwJ0": {
@@ -2381,28 +2408,13 @@
   "GSY1x_BGkhQ": {
    "views": 31,
    "likes": 1
+  },
+  "DkBVEtxS7eQ": {
+   "views": 39,
+   "likes": 3
   }
  },
  "used_visuals": [
-  "i4662134",
-  "i74073",
-  "i9558466",
-  "v121129",
-  "v13370",
-  "v270539",
-  "i164847",
-  "i1784292",
-  "i219984",
-  "v297815",
-  "v351",
-  "v3959",
-  "i3672073",
-  "i89467",
-  "v21657",
-  "v24623",
-  "v33154",
-  "v5205",
-  "i2278277",
   "i559641",
   "i565645",
   "i8669738",
@@ -2583,6 +2595,25 @@
   "i2186689",
   "i3145445",
   "i5567461",
-  "i6494467"
+  "i6494467",
+  "i11146",
+  "i1868064",
+  "i4667644",
+  "i8504392",
+  "v137698",
+  "v67383",
+  "i11007",
+  "i4925320",
+  "i7058736",
+  "i9937087",
+  "v49076",
+  "v5934",
+  "v9135",
+  "i3181007",
+  "i3456598",
+  "i5765211",
+  "i63190",
+  "i790424",
+  "v105687"
  ]
 }
