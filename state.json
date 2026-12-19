@@ -217,7 +217,12 @@
   "PTO0s8YQ49o",
   "e1zyr9K03c0",
   "kzfXBenNxeA",
-  "gen:7aded881b2"
+  "gen:7aded881b2",
+  "-kwF6M4juiU",
+  "gen:0ab36c1040",
+  "gen:00f34a7f05",
+  "gen:19c6f529bc",
+  "gen:9fd6297094"
  ],
  "published": [
   {
@@ -1699,6 +1704,30 @@
    "source_channel": "AI-ideas",
    "category": "physics",
    "publish_at": "2026-12-19T19:35:00Z"
+  },
+  {
+   "video_id": "nEe02UOHlTE",
+   "title": "لماذا نعتقد ان قوس قزح يحتوي سبعة الوان؟",
+   "source": "-kwF6M4juiU",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-20T08:19:00Z"
+  },
+  {
+   "video_id": "MSgfoo_2cIE",
+   "title": "لماذا صاعقة البرد أشد حرارة من الشمس؟",
+   "source": "gen:19c6f529bc",
+   "source_channel": "AI-ideas",
+   "category": "physics",
+   "publish_at": "2026-12-20T13:37:00Z"
+  },
+  {
+   "video_id": "Wd_SOTL3NFY",
+   "title": "كيف تلغي سماعات الرأس الضوضاء تماماً؟",
+   "source": "gen:9fd6297094",
+   "source_channel": "AI-ideas",
+   "category": "physics",
+   "publish_at": "2026-12-20T19:31:00Z"
   }
  ],
  "fails": {
@@ -1990,7 +2019,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 921,
+   "views": 923,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -1998,7 +2027,7 @@
    "likes": 8
   },
   "-1pxPZ4rBjo": {
-   "views": 104,
+   "views": 105,
    "likes": 1
   },
   "lDsNbdFZAYw": {
@@ -2070,7 +2099,7 @@
    "likes": 3
   },
   "umOrattVtWg": {
-   "views": 957,
+   "views": 958,
    "likes": 16
   },
   "sR5St6YFUKA": {
@@ -2130,7 +2159,7 @@
    "likes": 2
   },
   "VDbMyuMptls": {
-   "views": 555,
+   "views": 556,
    "likes": 5
   },
   "04AeAiYa0S4": {
@@ -2222,7 +2251,7 @@
    "likes": 0
   },
   "rh_xAvJmorc": {
-   "views": 399,
+   "views": 400,
    "likes": 7
   },
   "qfZJB22BBZg": {
@@ -2282,7 +2311,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 890,
+   "views": 891,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2330,7 +2359,7 @@
    "likes": 0
   },
   "H6K7Zq71EaY": {
-   "views": 63,
+   "views": 64,
    "likes": 0
   },
   "WSJMA1DGKeE": {
@@ -2390,11 +2419,11 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 988,
+   "views": 989,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
-   "views": 553,
+   "views": 554,
    "likes": 1
   },
   "9oaK4uLJwJ0": {
@@ -2410,35 +2439,23 @@
    "likes": 1
   },
   "DkBVEtxS7eQ": {
-   "views": 40,
+   "views": 41,
    "likes": 3
   },
   "8JIQEXqB_FY": {
    "views": 25,
    "likes": 0
+  },
+  "khNbFJpSBog": {
+   "views": 18,
+   "likes": 2
+  },
+  "FYK7TKrfCx8": {
+   "views": 927,
+   "likes": 3
   }
  },
  "used_visuals": [
-  "i559641",
-  "i565645",
-  "i8669738",
-  "v20285",
-  "v891",
-  "i3232758",
-  "i4497496",
-  "i7320516",
-  "i794464",
-  "v285661",
-  "v384401",
-  "v3957",
-  "i10427641",
-  "i11176",
-  "v10",
-  "v12",
-  "v271781",
-  "v27770",
-  "v6797",
-  "i2228507",
   "i345541",
   "i8057248",
   "v150865",
@@ -2618,6 +2635,26 @@
   "i5765211",
   "i63190",
   "i790424",
-  "v105687"
+  "v105687",
+  "i1744816",
+  "i3147494",
+  "i378903",
+  "i5383",
+  "i6991348",
+  "i795587",
+  "v63040",
+  "i168132",
+  "i4702140",
+  "i559641",
+  "i8727795",
+  "i9642339",
+  "v127915",
+  "i5073846",
+  "i564811",
+  "v112468",
+  "v210634",
+  "v250",
+  "v285205",
+  "v30902"
  ]
 }
