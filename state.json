@@ -222,7 +222,11 @@
   "gen:0ab36c1040",
   "gen:00f34a7f05",
   "gen:19c6f529bc",
-  "gen:9fd6297094"
+  "gen:9fd6297094",
+  "kIXkIBWo6vE",
+  "gen:3ac4632adf",
+  "gen:82569dcc02",
+  "gen:b4df2e7510"
  ],
  "published": [
   {
@@ -1728,6 +1732,30 @@
    "source_channel": "AI-ideas",
    "category": "physics",
    "publish_at": "2026-12-20T19:31:00Z"
+  },
+  {
+   "video_id": "1Y084XTxrAQ",
+   "title": "أين يختبئ الفضائيون في نظامنا الشمسي؟",
+   "source": "kIXkIBWo6vE",
+   "source_channel": "MinuteEarth",
+   "category": "space",
+   "publish_at": "2026-12-21T08:19:00Z"
+  },
+  {
+   "video_id": "2MegDs3Y4AY",
+   "title": "لماذا يقف الفلامنغو على رجل واحدة دون تعب؟",
+   "source": "gen:3ac4632adf",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-21T13:47:00Z"
+  },
+  {
+   "video_id": "LDczw_md6jo",
+   "title": "لماذا الزهرة أحر من عطارد رغم بعده عن الشمس؟",
+   "source": "gen:b4df2e7510",
+   "source_channel": "AI-ideas",
+   "category": "space",
+   "publish_at": "2026-12-21T19:43:00Z"
   }
  ],
  "fails": {
@@ -1823,7 +1851,7 @@
    "likes": 0
   },
   "lcrQNIwP48g": {
-   "views": 10,
+   "views": 11,
    "likes": 0
   },
   "hYPVXZLEqoY": {
@@ -2019,7 +2047,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 923,
+   "views": 931,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -2055,7 +2083,7 @@
    "likes": 0
   },
   "b8ioVVKAaoM": {
-   "views": 416,
+   "views": 417,
    "likes": 10
   },
   "I33AHD-YBJQ": {
@@ -2075,7 +2103,7 @@
    "likes": 0
   },
   "j8n_oe0R3NA": {
-   "views": 9,
+   "views": 10,
    "likes": 2
   },
   "NDPLn_9fWI4": {
@@ -2155,7 +2183,7 @@
    "likes": 0
   },
   "8ouAdqAQWCg": {
-   "views": 517,
+   "views": 518,
    "likes": 2
   },
   "VDbMyuMptls": {
@@ -2291,7 +2319,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 966,
+   "views": 970,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -2307,7 +2335,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 776,
+   "views": 777,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2367,7 +2395,7 @@
    "likes": 0
   },
   "Z5R2u-9PW8U": {
-   "views": 957,
+   "views": 958,
    "likes": 14
   },
   "GxmOPMaEApw": {
@@ -2383,7 +2411,7 @@
    "likes": 0
   },
   "3f1vxvlUQks": {
-   "views": 508,
+   "views": 510,
    "likes": 3
   },
   "8vb8uKKOLJQ": {
@@ -2411,7 +2439,7 @@
    "likes": 12
   },
   "AEL_2zPQYpo": {
-   "views": 30,
+   "views": 31,
    "likes": 0
   },
   "ojs6t5cNAIU": {
@@ -2419,7 +2447,7 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 995,
+   "views": 996,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
@@ -2435,7 +2463,7 @@
    "likes": 6
   },
   "GSY1x_BGkhQ": {
-   "views": 31,
+   "views": 34,
    "likes": 1
   },
   "DkBVEtxS7eQ": {
@@ -2443,7 +2471,7 @@
    "likes": 3
   },
   "8JIQEXqB_FY": {
-   "views": 25,
+   "views": 26,
    "likes": 0
   },
   "khNbFJpSBog": {
@@ -2451,36 +2479,23 @@
    "likes": 2
   },
   "FYK7TKrfCx8": {
-   "views": 927,
+   "views": 929,
    "likes": 3
   },
   "JMzJIXkC-o0": {
-   "views": 1187,
-   "likes": 24
+   "views": 1215,
+   "likes": 28
+  },
+  "lGa9UkVbi7s": {
+   "views": 685,
+   "likes": 20
+  },
+  "KpqY_f5PeWg": {
+   "views": 651,
+   "likes": 6
   }
  },
  "used_visuals": [
-  "i345541",
-  "i8057248",
-  "v150865",
-  "v43027",
-  "v5088",
-  "i1867381",
-  "i2852016",
-  "i2925471",
-  "v159310",
-  "v16530",
-  "v2709",
-  "v55990",
-  "i10412513",
-  "v127432",
-  "v139586",
-  "v15795",
-  "v18492",
-  "v36471",
-  "v581",
-  "i2793428",
-  "i6834164",
   "v183842",
   "v204204",
   "v6933",
@@ -2659,6 +2674,27 @@
   "v210634",
   "v250",
   "v285205",
-  "v30902"
+  "v30902",
+  "i11613",
+  "i11619",
+  "i1263436",
+  "i2826470",
+  "v188989",
+  "v33578",
+  "v351296",
+  "i1271405",
+  "i1406964",
+  "i171318",
+  "i19547",
+  "i8874351",
+  "i906170",
+  "i9190160",
+  "i11585",
+  "i11589",
+  "i4531540",
+  "i749673",
+  "v184184",
+  "v48597",
+  "v53878"
  ]
 }
