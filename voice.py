@@ -39,6 +39,18 @@ def _ts(t):
     m, s = divmod(rem, 60)
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
+def _chunks(words, n):
+    """بيقسم الكلمات لأسطر ترجمة (n كلمات)، ولو الجملة خلصت بيقفل السطر."""
+    out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) >= n or (len(w) > 3 and w[3]):
+            out.append(cur)
+            cur = []
+    if cur:
+        out.append(cur)
+    return out
+
 def build_ass(scene_words, path, hook=""):
     """scene_words: list of (scene_offset, [(s,e,word)...])"""
     head = f"""[Script Info]
@@ -60,7 +72,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines.append(f"Dialogue: 1,{_ts(0)},{_ts(config.HOOK_SECONDS)},Hook,,0,0,0,,{hook}")
     n = config.SUB_WORDS_PER_CHUNK
     for offset, words in scene_words:
-        chunks = [words[i:i + n] for i in range(0, len(words), n)]
+        chunks = _chunks(words, n)
         for i, ch in enumerate(chunks):
             start = offset + ch[0][0]
             end = offset + (chunks[i + 1][0][0] if i + 1 < len(chunks) else ch[-1][1] + 0.1)
@@ -130,7 +142,11 @@ def synth_script(texts, voice_name, workdir):
         total = max(probe_duration(trimmed), scenes[-1][-1][1] + 0.25)
         bounds = [0.0] + [(scenes[i - 1][-1][1] + scenes[i][0][0]) / 2 for i in range(1, len(scenes))] + [total]
         durs = [max(bounds[i + 1] - bounds[i], 0.5) for i in range(len(scenes))]
-        sw = [[(s, e, strip_marks(w)) for s, e, w in sc] for sc in scenes]
+        sw = []
+        for sc, text in zip(scenes, texts):
+            toks = text.split()
+            # الكلمة الرابعة = هل الكلمة دي آخر الجملة (عشان الترجمة ما تلزقش جملتين في سطر واحد)
+            sw.append([(s, e, strip_marks(w), bool(t) and t[-1] in ".!?؟…") for (s, e, w), t in zip(sc, toks)])
         return trimmed, durs, sw
     print("[i] تقسيم الكلمات مش مطابق - هستخدم الطريقة البديلة (مشهد مشهد)")
     return _synth_per_scene(texts, voice_name, workdir)

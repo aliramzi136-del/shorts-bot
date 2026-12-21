@@ -27,7 +27,10 @@ def hook_text(script):
     first = re.split(r"[.!؟?،,:]", t)[0].strip() or t
     if config.LANG_CODE != "ar":
         first = first.upper()
-    words = first.split()[:9]
+    words = first.split()
+    if len(words) > 12:   # جملة طويلة: بنقصها عند كلمة ونحط ... بدل ما تتقطع في نص الكلام
+        words = words[:10]
+        words[-1] += "..."
     return r"\N".join(" ".join(words[i:i + 3]) for i in range(0, len(words), 3))
 
 def make_video(script, workdir, used_clips=None):
@@ -38,14 +41,20 @@ def make_video(script, workdir, used_clips=None):
     parts = []
     cat_q = config.CATEGORY_FOOTAGE.get(script.get("category", "other"), config.CATEGORY_FOOTAGE["other"])
     for i, sc in enumerate(script["scenes"]):
-        queries = [sc.get("query"), sc.get("alt"), script.get("topic_query"), random.choice(cat_q)]
-        kind, path = footage.find_visual(queries, used_clips, os.path.join(workdir, f"c{i}"))
-        part = os.path.join(workdir, f"s{i}.mp4")
-        if kind == "image":
-            render.render_image(path, durs[i], part)
-        else:
-            render.render_clip(path, durs[i], part)   # path=None => خلفية سادة كحل أخير
-        parts.append(part)
+        # مشهد طويل بيتقسم لأكتر من لقطة، عشان ما تفضلش نفس الصورة 9 ثواني
+        n_parts = 1 if durs[i] <= 5.0 else (2 if durs[i] <= 9.0 else 3)
+        sub = durs[i] / n_parts
+        q, alt, topic = sc.get("query"), sc.get("alt"), script.get("topic_query")
+        orders = [[q, alt, topic], [alt, q, topic], [topic, alt, q]]
+        for j in range(n_parts):
+            queries = orders[j] + [random.choice(cat_q)]
+            kind, path = footage.find_visual(queries, used_clips, os.path.join(workdir, f"c{i}_{j}"))
+            part = os.path.join(workdir, f"s{i}_{j}.mp4")
+            if kind == "image":
+                render.render_image(path, sub, part)
+            else:
+                render.render_clip(path, sub, part)   # path=None => خلفية سادة كحل أخير
+            parts.append(part)
     total = sum(durs)
     if total > config.MAX_VIDEO_SECONDS + 2:
         print(f"[!] الفيديو {total:.0f}ث - أطول من المتوقع")
