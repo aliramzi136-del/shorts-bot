@@ -226,7 +226,10 @@
   "kIXkIBWo6vE",
   "gen:3ac4632adf",
   "gen:82569dcc02",
-  "gen:b4df2e7510"
+  "gen:b4df2e7510",
+  "kA-gs5v9q_A",
+  "qqWZg4sZNjk",
+  "u8zr-9CUgzg"
  ],
  "published": [
   {
@@ -1756,6 +1759,30 @@
    "source_channel": "AI-ideas",
    "category": "space",
    "publish_at": "2026-12-21T19:43:00Z"
+  },
+  {
+   "video_id": "9v1XPgg5Ksk",
+   "title": "لماذا تبتعد المجرات عنا إلى الأبد؟",
+   "source": "kA-gs5v9q_A",
+   "source_channel": "The Infographics Show",
+   "category": "space",
+   "publish_at": "2026-12-22T07:41:00Z"
+  },
+  {
+   "video_id": "kNnhQV1d6mQ",
+   "title": "هل يمكنك تحريك نقطة ضوء بسرعة أكبر من الضوء؟",
+   "source": "qqWZg4sZNjk",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-22T14:03:00Z"
+  },
+  {
+   "video_id": "zhlQY3KyPJc",
+   "title": "كم عدد البشر اللازم لإعادة إعمار الأرض؟",
+   "source": "u8zr-9CUgzg",
+   "source_channel": "MinuteEarth",
+   "category": "earth",
+   "publish_at": "2026-12-22T19:19:00Z"
   }
  ],
  "fails": {
@@ -2007,7 +2034,7 @@
    "likes": 0
   },
   "MEtsnZruIho": {
-   "views": 129,
+   "views": 130,
    "likes": 2
   },
   "2dVyXomwxZg": {
@@ -2127,7 +2154,7 @@
    "likes": 3
   },
   "umOrattVtWg": {
-   "views": 958,
+   "views": 960,
    "likes": 16
   },
   "sR5St6YFUKA": {
@@ -2167,7 +2194,7 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 507,
+   "views": 508,
    "likes": 5
   },
   "RgflHWYYePU": {
@@ -2175,7 +2202,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 68,
+   "views": 70,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2267,7 +2294,7 @@
    "likes": 4
   },
   "ZHPIrRxMkN0": {
-   "views": 3,
+   "views": 4,
    "likes": 0
   },
   "UW6nvdXT-1Q": {
@@ -2435,7 +2462,7 @@
    "likes": 10
   },
   "i7pfmLzMtOE": {
-   "views": 314,
+   "views": 315,
    "likes": 12
   },
   "AEL_2zPQYpo": {
@@ -2483,43 +2510,31 @@
    "likes": 3
   },
   "JMzJIXkC-o0": {
-   "views": 1218,
-   "likes": 28
+   "views": 1239,
+   "likes": 29
   },
   "lGa9UkVbi7s": {
-   "views": 686,
+   "views": 687,
    "likes": 20
   },
   "KpqY_f5PeWg": {
-   "views": 652,
+   "views": 656,
    "likes": 6
   },
   "D83rTqGEOlo": {
-   "views": 473,
+   "views": 478,
    "likes": 9
+  },
+  "XneznhRWCGg": {
+   "views": 954,
+   "likes": 9
+  },
+  "i1FdET1LXqE": {
+   "views": 954,
+   "likes": 10
   }
  },
  "used_visuals": [
-  "v183842",
-  "v204204",
-  "v6933",
-  "v69826",
-  "i11608",
-  "i1415723",
-  "i4106766",
-  "i4416194",
-  "i6069115",
-  "v216035",
-  "v72540",
-  "i2638404",
-  "i4055838",
-  "i4509194",
-  "i6816102",
-  "i8175062",
-  "v15299",
-  "i1990566",
-  "i2694561",
-  "i3576031",
   "i450854",
   "i5942468",
   "v142043",
@@ -2699,6 +2714,26 @@
   "i749673",
   "v184184",
   "v48597",
-  "v53878"
+  "v53878",
+  "i1845852",
+  "i2601927",
+  "i3802391",
+  "i6834164",
+  "v12",
+  "v368458",
+  "v53163",
+  "i2383996",
+  "i723095",
+  "v110921",
+  "v211789",
+  "v35590",
+  "v67139",
+  "v99350",
+  "i11015",
+  "i11084",
+  "i238135",
+  "i4807268",
+  "v21782",
+  "v23134"
  ]
 }
