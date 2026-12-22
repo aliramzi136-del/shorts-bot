@@ -229,7 +229,12 @@
   "gen:b4df2e7510",
   "kA-gs5v9q_A",
   "qqWZg4sZNjk",
-  "u8zr-9CUgzg"
+  "u8zr-9CUgzg",
+  "9PJvV5PYDm0",
+  "i45dfK7wYvA",
+  "gen:576afcf287",
+  "gen:925103aa78",
+  "gen:0936a3fe54"
  ],
  "published": [
   {
@@ -1783,6 +1788,30 @@
    "source_channel": "MinuteEarth",
    "category": "earth",
    "publish_at": "2026-12-22T19:19:00Z"
+  },
+  {
+   "video_id": "C_LLYfaupWQ",
+   "title": "هل القطط تسكن في عالمين في نفس الوقت؟",
+   "source": "i45dfK7wYvA",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-23T07:45:00Z"
+  },
+  {
+   "video_id": "-Fd9E0K_wWk",
+   "title": "ماذا لو أصبحت كوكب الأرض مثل زحل؟",
+   "source": "gen:925103aa78",
+   "source_channel": "AI-ideas",
+   "category": "space",
+   "publish_at": "2026-12-23T13:43:00Z"
+  },
+  {
+   "video_id": "E63TTOqN0sw",
+   "title": "كيف تعيش هذه الكائنات في أعمق نقاط المحيط؟",
+   "source": "gen:0936a3fe54",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-23T19:13:00Z"
   }
  ],
  "fails": {
@@ -1802,7 +1831,9 @@
   "gen:5b0936a0f2": 1,
   "gen:92f1706e29": 1,
   "M-S04VTdbGU": 1,
-  "gen:b40f751d35": 1
+  "gen:b40f751d35": 1,
+  "qrmRJfG5vM4": 1,
+  "bU9xvXyWrdk": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -1878,7 +1909,7 @@
    "likes": 0
   },
   "lcrQNIwP48g": {
-   "views": 11,
+   "views": 12,
    "likes": 0
   },
   "hYPVXZLEqoY": {
@@ -2122,7 +2153,7 @@
    "likes": 0
   },
   "QpigAnl-qU0": {
-   "views": 14,
+   "views": 15,
    "likes": 0
   },
   "m872hdiSl1I": {
@@ -2142,7 +2173,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 292,
+   "views": 293,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -2158,7 +2189,7 @@
    "likes": 16
   },
   "sR5St6YFUKA": {
-   "views": 1107,
+   "views": 1109,
    "likes": 14
   },
   "WSsBMI0rYe4": {
@@ -2258,7 +2289,7 @@
    "likes": 1
   },
   "X9qH6nt5KD0": {
-   "views": 6,
+   "views": 7,
    "likes": 0
   },
   "eShK-5dpblE": {
@@ -2346,7 +2377,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 970,
+   "views": 971,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -2458,11 +2489,11 @@
    "likes": 0
   },
   "Uaac-fCudDk": {
-   "views": 1088,
+   "views": 1090,
    "likes": 11
   },
   "i7pfmLzMtOE": {
-   "views": 316,
+   "views": 317,
    "likes": 12
   },
   "AEL_2zPQYpo": {
@@ -2474,11 +2505,11 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 1001,
+   "views": 1004,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
-   "views": 554,
+   "views": 555,
    "likes": 1
   },
   "9oaK4uLJwJ0": {
@@ -2486,7 +2517,7 @@
    "likes": 4
   },
   "gj_3BOMJvi8": {
-   "views": 539,
+   "views": 541,
    "likes": 6
   },
   "GSY1x_BGkhQ": {
@@ -2498,7 +2529,7 @@
    "likes": 3
   },
   "8JIQEXqB_FY": {
-   "views": 27,
+   "views": 28,
    "likes": 0
   },
   "khNbFJpSBog": {
@@ -2510,11 +2541,11 @@
    "likes": 3
   },
   "JMzJIXkC-o0": {
-   "views": 1240,
+   "views": 1241,
    "likes": 29
   },
   "lGa9UkVbi7s": {
-   "views": 687,
+   "views": 689,
    "likes": 20
   },
   "KpqY_f5PeWg": {
@@ -2522,7 +2553,7 @@
    "likes": 6
   },
   "D83rTqGEOlo": {
-   "views": 478,
+   "views": 480,
    "likes": 9
   },
   "XneznhRWCGg": {
@@ -2530,46 +2561,23 @@
    "likes": 9
   },
   "i1FdET1LXqE": {
-   "views": 954,
+   "views": 955,
    "likes": 10
   },
   "ZdWd3XGSnsE": {
-   "views": 354,
+   "views": 361,
    "likes": 7
   },
   "_YiguEOAwYs": {
-   "views": 902,
+   "views": 903,
    "likes": 10
+  },
+  "OS3o1OnZ3yU": {
+   "views": 990,
+   "likes": 7
   }
  },
  "used_visuals": [
-  "i450854",
-  "i5942468",
-  "v142043",
-  "v263734",
-  "i2830670",
-  "i7062243",
-  "i7553962",
-  "i8258264",
-  "v42586",
-  "v64814",
-  "i11171",
-  "i370563",
-  "i4591096",
-  "i4651185",
-  "i498748",
-  "i7520535",
-  "v82659",
-  "i4535320",
-  "i5265096",
-  "v216058",
-  "v36436",
-  "v73552",
-  "v91633",
-  "i112387",
-  "i5303864",
-  "i8891625",
-  "v1101",
   "v133698",
   "v3584",
   "v44718",
@@ -2742,6 +2750,33 @@
   "i238135",
   "i4807268",
   "v21782",
-  "v23134"
+  "v23134",
+  "i1784292",
+  "i1836722",
+  "i1845497",
+  "i220005",
+  "i5018046",
+  "i5164145",
+  "i5669577",
+  "i5727135",
+  "i8862636",
+  "v159050",
+  "i1972850",
+  "i3063614",
+  "i6146015",
+  "i6876830",
+  "i8175062",
+  "i92968",
+  "v29342",
+  "v6268",
+  "i1415723",
+  "i3255634",
+  "i4497496",
+  "i6327182",
+  "i7320516",
+  "i8219444",
+  "i8258856",
+  "i8562474",
+  "v229221"
  ]
 }
