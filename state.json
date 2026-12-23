@@ -234,7 +234,10 @@
   "i45dfK7wYvA",
   "gen:576afcf287",
   "gen:925103aa78",
-  "gen:0936a3fe54"
+  "gen:0936a3fe54",
+  "cbfwvcXoDM8",
+  "bU9xvXyWrdk",
+  "qrmRJfG5vM4"
  ],
  "published": [
   {
@@ -1812,6 +1815,30 @@
    "source_channel": "AI-ideas",
    "category": "animals",
    "publish_at": "2026-12-23T19:13:00Z"
+  },
+  {
+   "video_id": "EECkcYYMBs8",
+   "title": "هل يمكن أن يصبح الطقس بارداً لدرجة تمنع الثلج؟",
+   "source": "cbfwvcXoDM8",
+   "source_channel": "MinuteEarth",
+   "category": "earth",
+   "publish_at": "2026-12-24T07:43:00Z"
+  },
+  {
+   "video_id": "nDr__V6gu48",
+   "title": "كم يوما يستغرق الدوران حول الشمس؟",
+   "source": "bU9xvXyWrdk",
+   "source_channel": "minutephysics",
+   "category": "space",
+   "publish_at": "2026-12-24T14:11:00Z"
+  },
+  {
+   "video_id": "Y8IMsnXBXXE",
+   "title": "هل السهم المتحرك ساكن حقا؟",
+   "source": "qrmRJfG5vM4",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2026-12-24T19:32:00Z"
   }
  ],
  "fails": {
@@ -2233,7 +2260,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 70,
+   "views": 72,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2321,7 +2348,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 742,
+   "views": 744,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2353,7 +2380,7 @@
    "likes": 0
   },
   "N7qe9uWI488": {
-   "views": 11,
+   "views": 13,
    "likes": 0
   },
   "Dd0aHG4UF5w": {
@@ -2393,7 +2420,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 777,
+   "views": 778,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2497,7 +2524,7 @@
    "likes": 12
   },
   "AEL_2zPQYpo": {
-   "views": 31,
+   "views": 32,
    "likes": 0
   },
   "ojs6t5cNAIU": {
@@ -2533,7 +2560,7 @@
    "likes": 0
   },
   "khNbFJpSBog": {
-   "views": 18,
+   "views": 19,
    "likes": 2
   },
   "FYK7TKrfCx8": {
@@ -2561,15 +2588,15 @@
    "likes": 9
   },
   "i1FdET1LXqE": {
-   "views": 955,
+   "views": 956,
    "likes": 10
   },
   "ZdWd3XGSnsE": {
-   "views": 361,
+   "views": 364,
    "likes": 7
   },
   "_YiguEOAwYs": {
-   "views": 904,
+   "views": 905,
    "likes": 10
   },
   "OS3o1OnZ3yU": {
@@ -2577,41 +2604,19 @@
    "likes": 7
   },
   "nEe02UOHlTE": {
-   "views": 987,
+   "views": 989,
    "likes": 7
   },
   "MSgfoo_2cIE": {
-   "views": 977,
+   "views": 978,
    "likes": 11
+  },
+  "Wd_SOTL3NFY": {
+   "views": 327,
+   "likes": 3
   }
  },
  "used_visuals": [
-  "v133698",
-  "v3584",
-  "v44718",
-  "i2116869",
-  "i3271579",
-  "i5281668",
-  "i8617098",
-  "v126545",
-  "v214619",
-  "v72344",
-  "v103053",
-  "v126832",
-  "v143014",
-  "v145682",
-  "v226200",
-  "v37713",
-  "v5715",
-  "i10528056",
-  "i1336664",
-  "i1489042",
-  "i2657140",
-  "i3655003",
-  "i6536782",
-  "v55759",
-  "i175521",
-  "i2816457",
   "i63014",
   "v142363",
   "v54919",
@@ -2785,6 +2790,32 @@
   "i8219444",
   "i8258856",
   "i8562474",
-  "v229221"
+  "v229221",
+  "i10611649",
+  "i4760841",
+  "i482690",
+  "i5581991",
+  "i5942468",
+  "i9450914",
+  "v18491",
+  "v7952",
+  "i10442202",
+  "i11627",
+  "i1594855",
+  "i5426757",
+  "v15298",
+  "v176798",
+  "v215598",
+  "i10254839",
+  "i1211819",
+  "i1947630",
+  "i2475886",
+  "i2534213",
+  "i2693308",
+  "i3659537",
+  "i72867",
+  "v130273",
+  "v30438",
+  "v366595"
  ]
 }
