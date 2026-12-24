@@ -237,7 +237,10 @@
   "gen:0936a3fe54",
   "cbfwvcXoDM8",
   "bU9xvXyWrdk",
-  "qrmRJfG5vM4"
+  "qrmRJfG5vM4",
+  "YaGEjPdJycA",
+  "sPY3lry_Lg0",
+  "KGX3NoVxPEM"
  ],
  "published": [
   {
@@ -1839,6 +1842,30 @@
    "source_channel": "PBS Space Time",
    "category": "physics",
    "publish_at": "2026-12-24T19:32:00Z"
+  },
+  {
+   "video_id": "ccyNsGYYyp8",
+   "title": "هل يمكن للجاذبية أن تحرف مسار الضوء؟",
+   "source": "YaGEjPdJycA",
+   "source_channel": "minutephysics",
+   "category": "physics",
+   "publish_at": "2026-12-25T08:19:00Z"
+  },
+  {
+   "video_id": "3w6LUccHV50",
+   "title": "هل يوجد أصغر حد للمكان في الكون؟",
+   "source": "sPY3lry_Lg0",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2026-12-25T14:13:00Z"
+  },
+  {
+   "video_id": "fvb8oHoDTY4",
+   "title": "كيف تتنفس هذه الكائنات بدون رئات؟",
+   "source": "KGX3NoVxPEM",
+   "source_channel": "Tom Scott",
+   "category": "animals",
+   "publish_at": "2026-12-25T19:52:00Z"
   }
  ],
  "fails": {
@@ -1952,7 +1979,7 @@
    "likes": 0
   },
   "5hp-xVxT56k": {
-   "views": 9,
+   "views": 10,
    "likes": 0
   },
   "FYSBGJ6eQb8": {
@@ -2108,7 +2135,7 @@
    "likes": 0
   },
   "tS3FuGsb6Bk": {
-   "views": 974,
+   "views": 975,
    "likes": 7
   },
   "w0I26lLFsGk": {
@@ -2172,7 +2199,7 @@
    "likes": 10
   },
   "I33AHD-YBJQ": {
-   "views": 1004,
+   "views": 1005,
    "likes": 12
   },
   "MZliCTuybzU": {
@@ -2256,7 +2283,7 @@
    "likes": 5
   },
   "RgflHWYYePU": {
-   "views": 1031,
+   "views": 1032,
    "likes": 7
   },
   "EeCCP2l-aA4": {
@@ -2412,7 +2439,7 @@
    "likes": 0
   },
   "Ianla5bcaAc": {
-   "views": 665,
+   "views": 666,
    "likes": 3
   },
   "kh-UTDm_Eg4": {
@@ -2424,7 +2451,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 891,
+   "views": 892,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2508,7 +2535,7 @@
    "likes": 0
   },
   "KsQOyDiNx18": {
-   "views": 175,
+   "views": 176,
    "likes": 4
   },
   "WKhQP6LyjvA": {
@@ -2524,7 +2551,7 @@
    "likes": 12
   },
   "AEL_2zPQYpo": {
-   "views": 32,
+   "views": 34,
    "likes": 0
   },
   "ojs6t5cNAIU": {
@@ -2532,7 +2559,7 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 1005,
+   "views": 1006,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
@@ -2588,7 +2615,7 @@
    "likes": 9
   },
   "i1FdET1LXqE": {
-   "views": 956,
+   "views": 957,
    "likes": 10
   },
   "ZdWd3XGSnsE": {
@@ -2604,7 +2631,7 @@
    "likes": 7
   },
   "nEe02UOHlTE": {
-   "views": 989,
+   "views": 990,
    "likes": 7
   },
   "MSgfoo_2cIE": {
@@ -2612,54 +2639,23 @@
    "likes": 11
   },
   "Wd_SOTL3NFY": {
-   "views": 327,
+   "views": 330,
    "likes": 3
   },
   "1Y084XTxrAQ": {
-   "views": 79,
+   "views": 80,
    "likes": 2
   },
   "2MegDs3Y4AY": {
-   "views": 1018,
+   "views": 1019,
    "likes": 10
+  },
+  "LDczw_md6jo": {
+   "views": 951,
+   "likes": 18
   }
  },
  "used_visuals": [
-  "i63014",
-  "v142363",
-  "v54919",
-  "v55933",
-  "v71745",
-  "i10119351",
-  "i1276384",
-  "i2141120",
-  "i4542700",
-  "v21223",
-  "v5058",
-  "i2440982",
-  "i4375059",
-  "v151868",
-  "v25168",
-  "v65959",
-  "v81185",
-  "i5410078",
-  "i6141440",
-  "v107019",
-  "v178908",
-  "v245930",
-  "v306248",
-  "v96772",
-  "i3267701",
-  "i4286600",
-  "i5971598",
-  "v324685",
-  "v4360",
-  "v5461",
-  "i6482328",
-  "v1393",
-  "v238",
-  "v24368",
-  "v85523",
   "v93443",
   "i60598",
   "i7246831",
@@ -2824,6 +2820,41 @@
   "i72867",
   "v130273",
   "v30438",
-  "v366595"
+  "v366595",
+  "i1177291",
+  "i4106766",
+  "v136933",
+  "v14",
+  "v176534",
+  "v184030",
+  "v203336",
+  "v212024",
+  "v219969",
+  "v238264",
+  "v25663",
+  "v280939",
+  "v581",
+  "v6436",
+  "i2559645",
+  "v12500",
+  "v171185",
+  "v173104",
+  "v18249",
+  "v234416",
+  "v2654",
+  "v298707",
+  "v42586",
+  "v50331",
+  "v50588",
+  "v55759",
+  "v6851",
+  "i1599527",
+  "i1851456",
+  "i4060710",
+  "i4243709",
+  "i452927",
+  "i5234306",
+  "i5438288",
+  "i834593"
  ]
 }
