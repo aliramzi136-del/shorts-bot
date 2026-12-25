@@ -240,7 +240,10 @@
   "qrmRJfG5vM4",
   "YaGEjPdJycA",
   "sPY3lry_Lg0",
-  "KGX3NoVxPEM"
+  "KGX3NoVxPEM",
+  "PwZdtsIbXps",
+  "gen:3a3847ee8d",
+  "gen:85227dd0c5"
  ],
  "published": [
   {
@@ -1866,6 +1869,30 @@
    "source_channel": "Tom Scott",
    "category": "animals",
    "publish_at": "2026-12-25T19:52:00Z"
+  },
+  {
+   "video_id": "TTrCorVR0-Y",
+   "title": "ما هو أعلى ارتفاع يمكن أن يصله طائر؟",
+   "source": "PwZdtsIbXps",
+   "source_channel": "MinuteEarth",
+   "category": "animals",
+   "publish_at": "2026-12-26T08:03:00Z"
+  },
+  {
+   "video_id": "54rnL7iQ7I8",
+   "title": "لماذا يعتقد العلماء أنها تمطر ألماسا على نبتون وأورانوس؟",
+   "source": "gen:3a3847ee8d",
+   "source_channel": "AI-ideas",
+   "category": "space",
+   "publish_at": "2026-12-26T13:45:00Z"
+  },
+  {
+   "video_id": "IN83Ini1Wrc",
+   "title": "كيف تطير البومة في صمت تام بدون صوت؟",
+   "source": "gen:85227dd0c5",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-26T19:55:00Z"
   }
  ],
  "fails": {
@@ -2019,7 +2046,7 @@
    "likes": 0
   },
   "ypVxqzjZoqw": {
-   "views": 1030,
+   "views": 1031,
    "likes": 6
   },
   "RJgVu7LYdtM": {
@@ -2135,11 +2162,11 @@
    "likes": 0
   },
   "tS3FuGsb6Bk": {
-   "views": 975,
+   "views": 977,
    "likes": 7
   },
   "w0I26lLFsGk": {
-   "views": 822,
+   "views": 823,
    "likes": 5
   },
   "jFxbex6dCIc": {
@@ -2335,7 +2362,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 990,
+   "views": 992,
    "likes": 18
   },
   "0upEWUse1Qs": {
@@ -2447,11 +2474,11 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 778,
+   "views": 782,
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 892,
+   "views": 893,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2515,7 +2542,7 @@
    "likes": 0
   },
   "39CXSV-whIs": {
-   "views": 131,
+   "views": 132,
    "likes": 1
   },
   "1s4Ra5Oq-rk": {
@@ -2523,7 +2550,7 @@
    "likes": 0
   },
   "3f1vxvlUQks": {
-   "views": 510,
+   "views": 511,
    "likes": 3
   },
   "8vb8uKKOLJQ": {
@@ -2599,7 +2626,7 @@
    "likes": 29
   },
   "lGa9UkVbi7s": {
-   "views": 689,
+   "views": 690,
    "likes": 20
   },
   "KpqY_f5PeWg": {
@@ -2627,7 +2654,7 @@
    "likes": 10
   },
   "OS3o1OnZ3yU": {
-   "views": 991,
+   "views": 994,
    "likes": 7
   },
   "nEe02UOHlTE": {
@@ -2635,11 +2662,11 @@
    "likes": 7
   },
   "MSgfoo_2cIE": {
-   "views": 978,
+   "views": 980,
    "likes": 11
   },
   "Wd_SOTL3NFY": {
-   "views": 330,
+   "views": 331,
    "likes": 3
   },
   "1Y084XTxrAQ": {
@@ -2655,54 +2682,19 @@
    "likes": 18
   },
   "9v1XPgg5Ksk": {
-   "views": 462,
+   "views": 463,
    "likes": 9
   },
   "kNnhQV1d6mQ": {
-   "views": 916,
+   "views": 917,
    "likes": 8
+  },
+  "zhlQY3KyPJc": {
+   "views": 953,
+   "likes": 12
   }
  },
  "used_visuals": [
-  "v93443",
-  "i60598",
-  "i7246831",
-  "v25265",
-  "v293467",
-  "v44828",
-  "i505139",
-  "v121805",
-  "v129936",
-  "v133081",
-  "v216037",
-  "v228",
-  "v55202",
-  "v1236",
-  "v18741",
-  "v198117",
-  "v223661",
-  "v225198",
-  "v6044",
-  "v6433",
-  "i2947068",
-  "i62911",
-  "v136149",
-  "v197486",
-  "v216098",
-  "v3459",
-  "i2134408",
-  "i217044",
-  "i2186689",
-  "i3145445",
-  "i5567461",
-  "i6494467",
-  "i11146",
-  "i1868064",
-  "i4667644",
-  "i8504392",
-  "v137698",
-  "v67383",
-  "i11007",
   "i4925320",
   "i7058736",
   "i9937087",
@@ -2863,6 +2855,45 @@
   "i452927",
   "i5234306",
   "i5438288",
-  "i834593"
+  "i834593",
+  "i1033767",
+  "i1582259",
+  "i1635657",
+  "i2169514",
+  "i4464660",
+  "i5260865",
+  "i6071475",
+  "i7490320",
+  "i8485592",
+  "v175027",
+  "v372643",
+  "i4740077",
+  "i6775208",
+  "i8433579",
+  "v116447",
+  "v14278",
+  "v145737",
+  "v171361",
+  "v185082",
+  "v188508",
+  "v213814",
+  "v37694",
+  "v37695",
+  "v55982",
+  "v66516",
+  "v66949",
+  "i10427080",
+  "i10505617",
+  "i2952073",
+  "i436567",
+  "i4718580",
+  "i5576668",
+  "i7448590",
+  "i7454661",
+  "i8233573",
+  "i8387465",
+  "i9971562",
+  "v370423",
+  "v379423"
  ]
 }
