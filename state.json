@@ -243,7 +243,10 @@
   "KGX3NoVxPEM",
   "PwZdtsIbXps",
   "gen:3a3847ee8d",
-  "gen:85227dd0c5"
+  "gen:85227dd0c5",
+  "QdPBNbWylK8",
+  "OijL3Il1rKw",
+  "bTy1nu0nYLQ"
  ],
  "published": [
   {
@@ -1893,6 +1896,30 @@
    "source_channel": "AI-ideas",
    "category": "animals",
    "publish_at": "2026-12-26T19:55:00Z"
+  },
+  {
+   "video_id": "MuVUIBmvFh8",
+   "title": "ما هي الآلة التي اعتبرها إديسون أعجوبة العالم الثامنة؟",
+   "source": "QdPBNbWylK8",
+   "source_channel": "Tom Scott",
+   "category": "how-it-works",
+   "publish_at": "2026-12-27T07:35:00Z"
+  },
+  {
+   "video_id": "dPMMw5t_-Vc",
+   "title": "لماذا تمتلك عظامك قوة مذهلة للتحمل؟",
+   "source": "OijL3Il1rKw",
+   "source_channel": "The Infographics Show",
+   "category": "human-body",
+   "publish_at": "2026-12-27T13:59:00Z"
+  },
+  {
+   "video_id": "J1eS1Dli0ro",
+   "title": "هل حرارة جسمك حقا سبعة وثلاثون درجة؟",
+   "source": "bTy1nu0nYLQ",
+   "source_channel": "SciShow",
+   "category": "human-body",
+   "publish_at": "2026-12-27T19:15:00Z"
   }
  ],
  "fails": {
@@ -1990,7 +2017,7 @@
    "likes": 0
   },
   "lcrQNIwP48g": {
-   "views": 12,
+   "views": 14,
    "likes": 0
   },
   "hYPVXZLEqoY": {
@@ -2082,7 +2109,7 @@
    "likes": 1
   },
   "TF21XGJz5Ro": {
-   "views": 8,
+   "views": 9,
    "likes": 0
   },
   "a8MooodYenk": {
@@ -2154,7 +2181,7 @@
    "likes": 0
   },
   "-ft1YrJXmYI": {
-   "views": 425,
+   "views": 426,
    "likes": 6
   },
   "t_InIykU0Rk": {
@@ -2202,7 +2229,7 @@
    "likes": 0
   },
   "gMyi2fk9f0U": {
-   "views": 878,
+   "views": 880,
    "likes": 3
   },
   "nR9Ngoiq3B8": {
@@ -2306,7 +2333,7 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 508,
+   "views": 510,
    "likes": 5
   },
   "RgflHWYYePU": {
@@ -2362,7 +2389,7 @@
    "likes": 7
   },
   "2DZW3FmCjws": {
-   "views": 992,
+   "views": 993,
    "likes": 18
   },
   "0upEWUse1Qs": {
@@ -2394,7 +2421,7 @@
    "likes": 0
   },
   "0vDAgnwTUGg": {
-   "views": 862,
+   "views": 863,
    "likes": 11
   },
   "9eKqcSpzqfw": {
@@ -2402,7 +2429,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 744,
+   "views": 745,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2638,7 +2665,7 @@
    "likes": 9
   },
   "XneznhRWCGg": {
-   "views": 954,
+   "views": 956,
    "likes": 9
   },
   "i1FdET1LXqE": {
@@ -2646,7 +2673,7 @@
    "likes": 10
   },
   "ZdWd3XGSnsE": {
-   "views": 364,
+   "views": 365,
    "likes": 7
   },
   "_YiguEOAwYs": {
@@ -2658,7 +2685,7 @@
    "likes": 7
   },
   "nEe02UOHlTE": {
-   "views": 990,
+   "views": 993,
    "likes": 7
   },
   "MSgfoo_2cIE": {
@@ -2678,11 +2705,11 @@
    "likes": 10
   },
   "LDczw_md6jo": {
-   "views": 953,
+   "views": 954,
    "likes": 18
   },
   "9v1XPgg5Ksk": {
-   "views": 463,
+   "views": 464,
    "likes": 9
   },
   "kNnhQV1d6mQ": {
@@ -2690,7 +2717,7 @@
    "likes": 8
   },
   "zhlQY3KyPJc": {
-   "views": 953,
+   "views": 955,
    "likes": 12
   },
   "C_LLYfaupWQ": {
@@ -2698,45 +2725,15 @@
    "likes": 0
   },
   "-Fd9E0K_wWk": {
-   "views": 1022,
-   "likes": 7
+   "views": 1039,
+   "likes": 8
+  },
+  "E63TTOqN0sw": {
+   "views": 863,
+   "likes": 5
   }
  },
  "used_visuals": [
-  "i4925320",
-  "i7058736",
-  "i9937087",
-  "v49076",
-  "v5934",
-  "v9135",
-  "i3181007",
-  "i3456598",
-  "i5765211",
-  "i63190",
-  "i790424",
-  "v105687",
-  "i1744816",
-  "i3147494",
-  "i378903",
-  "i5383",
-  "i6991348",
-  "i795587",
-  "v63040",
-  "i168132",
-  "i4702140",
-  "i559641",
-  "i8727795",
-  "i9642339",
-  "v127915",
-  "i5073846",
-  "i564811",
-  "v112468",
-  "v210634",
-  "v250",
-  "v285205",
-  "v30902",
-  "i11613",
-  "i11619",
   "i1263436",
   "i2826470",
   "v188989",
@@ -2902,6 +2899,40 @@
   "i8387465",
   "i9971562",
   "v370423",
-  "v379423"
+  "v379423",
+  "i1248089",
+  "i1278142",
+  "i1751326",
+  "i210640",
+  "i253437",
+  "i2608394",
+  "i3191580",
+  "i414941",
+  "i479270",
+  "i56645",
+  "i67763",
+  "i7454951",
+  "v212001",
+  "i1281282",
+  "i2267910",
+  "i2634974",
+  "i4771828",
+  "i5045848",
+  "i7118123",
+  "i892509",
+  "v159049",
+  "v84705",
+  "v84708",
+  "v8605",
+  "i2179122",
+  "i2568476",
+  "i3556090",
+  "i4882633",
+  "i5394604",
+  "i569515",
+  "i6625472",
+  "i707069",
+  "v202987",
+  "v329200"
  ]
 }
