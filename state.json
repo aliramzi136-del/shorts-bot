@@ -246,7 +246,10 @@
   "gen:85227dd0c5",
   "QdPBNbWylK8",
   "OijL3Il1rKw",
-  "bTy1nu0nYLQ"
+  "bTy1nu0nYLQ",
+  "gen:9cf5337800",
+  "gen:c5c88928af",
+  "gen:c56eb3568d"
  ],
  "published": [
   {
@@ -1920,6 +1923,30 @@
    "source_channel": "SciShow",
    "category": "human-body",
    "publish_at": "2026-12-27T19:15:00Z"
+  },
+  {
+   "video_id": "cDokKuvAox0",
+   "title": "لماذا تضيء كائنات الأعماق في ظلام المحيط؟",
+   "source": "gen:9cf5337800",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-28T07:43:00Z"
+  },
+  {
+   "video_id": "47Cml314xPM",
+   "title": "ماذا يحدث إذا سقطت قطرة ماء على سطح شديد السخونة؟",
+   "source": "gen:c5c88928af",
+   "source_channel": "AI-ideas",
+   "category": "physics",
+   "publish_at": "2026-12-28T14:10:00Z"
+  },
+  {
+   "video_id": "u2AxBhrPY8M",
+   "title": "كيف تبني النحل أشكالاً هندسية مثالية بدون مسطرة؟",
+   "source": "gen:c56eb3568d",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-28T19:32:00Z"
   }
  ],
  "fails": {
@@ -1941,7 +1968,8 @@
   "M-S04VTdbGU": 1,
   "gen:b40f751d35": 1,
   "qrmRJfG5vM4": 1,
-  "bU9xvXyWrdk": 1
+  "bU9xvXyWrdk": 1,
+  "UAYFoeL5zDU": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -2093,7 +2121,7 @@
    "likes": 0
   },
   "fWRpXh5qPYE": {
-   "views": 107,
+   "views": 108,
    "likes": 0
   },
   "Ymp0QJvKke8": {
@@ -2281,7 +2309,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 293,
+   "views": 295,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -2441,7 +2469,7 @@
    "likes": 0
   },
   "R1BowVcP1G4": {
-   "views": 11,
+   "views": 12,
    "likes": 0
   },
   "rh_xAvJmorc": {
@@ -2457,7 +2485,7 @@
    "likes": 0
   },
   "2RV8je-UF0c": {
-   "views": 5,
+   "views": 6,
    "likes": 0
   },
   "N7qe9uWI488": {
@@ -2485,7 +2513,7 @@
    "likes": 1
   },
   "ovbG9DJkQn4": {
-   "views": 972,
+   "views": 973,
    "likes": 6
   },
   "wRmK0kRvB-8": {
@@ -2505,7 +2533,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 893,
+   "views": 894,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2561,7 +2589,7 @@
    "likes": 0
   },
   "Z5R2u-9PW8U": {
-   "views": 959,
+   "views": 960,
    "likes": 14
   },
   "GxmOPMaEApw": {
@@ -2613,7 +2641,7 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 1008,
+   "views": 1009,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
@@ -2665,7 +2693,7 @@
    "likes": 9
   },
   "XneznhRWCGg": {
-   "views": 956,
+   "views": 958,
    "likes": 9
   },
   "i1FdET1LXqE": {
@@ -2681,11 +2709,11 @@
    "likes": 10
   },
   "OS3o1OnZ3yU": {
-   "views": 995,
+   "views": 1001,
    "likes": 7
   },
   "nEe02UOHlTE": {
-   "views": 993,
+   "views": 994,
    "likes": 7
   },
   "MSgfoo_2cIE": {
@@ -2717,7 +2745,7 @@
    "likes": 8
   },
   "zhlQY3KyPJc": {
-   "views": 955,
+   "views": 957,
    "likes": 12
   },
   "C_LLYfaupWQ": {
@@ -2725,46 +2753,27 @@
    "likes": 0
   },
   "-Fd9E0K_wWk": {
-   "views": 1053,
+   "views": 1081,
    "likes": 9
   },
   "E63TTOqN0sw": {
-   "views": 863,
+   "views": 860,
    "likes": 5
   },
   "EECkcYYMBs8": {
    "views": 930,
    "likes": 5
+  },
+  "nDr__V6gu48": {
+   "views": 1009,
+   "likes": 7
+  },
+  "Y8IMsnXBXXE": {
+   "views": 92,
+   "likes": 0
   }
  },
  "used_visuals": [
-  "i1263436",
-  "i2826470",
-  "v188989",
-  "v33578",
-  "v351296",
-  "i1271405",
-  "i1406964",
-  "i171318",
-  "i19547",
-  "i8874351",
-  "i906170",
-  "i9190160",
-  "i11585",
-  "i11589",
-  "i4531540",
-  "i749673",
-  "v184184",
-  "v48597",
-  "v53878",
-  "i1845852",
-  "i2601927",
-  "i3802391",
-  "i6834164",
-  "v12",
-  "v368458",
-  "v53163",
-  "i2383996",
   "i723095",
   "v110921",
   "v211789",
@@ -2937,6 +2946,33 @@
   "i6625472",
   "i707069",
   "v202987",
-  "v329200"
+  "v329200",
+  "i10233816",
+  "i3467000",
+  "i4231466",
+  "i4286600",
+  "v120796",
+  "v15831",
+  "v229623",
+  "v303795",
+  "i1867636",
+  "i2432374",
+  "i316571",
+  "i4398812",
+  "i4970738",
+  "i5728085",
+  "i5971598",
+  "i839233",
+  "v113861",
+  "v26924",
+  "i10520977",
+  "i2549125",
+  "i2612075",
+  "i4126065",
+  "i4607207",
+  "i531948",
+  "i5476253",
+  "v26011",
+  "v61945"
  ]
 }
