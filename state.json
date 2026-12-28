@@ -249,7 +249,10 @@
   "bTy1nu0nYLQ",
   "gen:9cf5337800",
   "gen:c5c88928af",
-  "gen:c56eb3568d"
+  "gen:c56eb3568d",
+  "UAYFoeL5zDU",
+  "gen:f2241af6b4",
+  "gen:f69451f33d"
  ],
  "published": [
   {
@@ -1947,6 +1950,30 @@
    "source_channel": "AI-ideas",
    "category": "animals",
    "publish_at": "2026-12-28T19:32:00Z"
+  },
+  {
+   "video_id": "ZDX9x5Z9quE",
+   "title": "هل تعلم عدد القارات الحقيقي على كوكب الأرض؟",
+   "source": "UAYFoeL5zDU",
+   "source_channel": "SciShow",
+   "category": "earth",
+   "publish_at": "2026-12-29T07:37:00Z"
+  },
+  {
+   "video_id": "YwKvsDe-M9k",
+   "title": "كيف تتجمد الضفادع تماما في الشتاء ثم تعود للحياة؟",
+   "source": "gen:f2241af6b4",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-29T14:06:00Z"
+  },
+  {
+   "video_id": "M-4cEAhZXh0",
+   "title": "لماذا لا نرى الوجه الآخر للقمر ابدا؟",
+   "source": "gen:f69451f33d",
+   "source_channel": "AI-ideas",
+   "category": "space",
+   "publish_at": "2026-12-29T19:06:00Z"
   }
  ],
  "fails": {
@@ -1969,7 +1996,8 @@
   "gen:b40f751d35": 1,
   "qrmRJfG5vM4": 1,
   "bU9xvXyWrdk": 1,
-  "UAYFoeL5zDU": 1
+  "UAYFoeL5zDU": 1,
+  "En5rSRdMh08": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -2013,7 +2041,7 @@
    "likes": 0
   },
   "TbQfmmiLTH8": {
-   "views": 26,
+   "views": 28,
    "likes": 0
   },
   "sG6rbsO0W2c": {
@@ -2125,7 +2153,7 @@
    "likes": 0
   },
   "Ymp0QJvKke8": {
-   "views": 159,
+   "views": 160,
    "likes": 2
   },
   "H6rmI9-F9E4": {
@@ -2245,7 +2273,7 @@
    "likes": 10
   },
   "Gts2XY0GqfY": {
-   "views": 949,
+   "views": 950,
    "likes": 8
   },
   "-1pxPZ4rBjo": {
@@ -2277,7 +2305,7 @@
    "likes": 0
   },
   "b8ioVVKAaoM": {
-   "views": 417,
+   "views": 418,
    "likes": 10
   },
   "I33AHD-YBJQ": {
@@ -2369,7 +2397,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 75,
+   "views": 76,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2457,7 +2485,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 745,
+   "views": 746,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2529,7 +2557,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 782,
+   "views": 785,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2713,7 +2741,7 @@
    "likes": 7
   },
   "nEe02UOHlTE": {
-   "views": 996,
+   "views": 997,
    "likes": 7
   },
   "MSgfoo_2cIE": {
@@ -2753,7 +2781,7 @@
    "likes": 0
   },
   "-Fd9E0K_wWk": {
-   "views": 1083,
+   "views": 1084,
    "likes": 9
   },
   "E63TTOqN0sw": {
@@ -2761,7 +2789,7 @@
    "likes": 5
   },
   "EECkcYYMBs8": {
-   "views": 931,
+   "views": 939,
    "likes": 5
   },
   "nDr__V6gu48": {
@@ -2769,47 +2797,23 @@
    "likes": 7
   },
   "Y8IMsnXBXXE": {
-   "views": 92,
+   "views": 93,
    "likes": 0
   },
   "ccyNsGYYyp8": {
    "views": 81,
    "likes": 2
+  },
+  "3w6LUccHV50": {
+   "views": 561,
+   "likes": 8
+  },
+  "fvb8oHoDTY4": {
+   "views": 797,
+   "likes": 6
   }
  },
  "used_visuals": [
-  "i723095",
-  "v110921",
-  "v211789",
-  "v35590",
-  "v67139",
-  "v99350",
-  "i11015",
-  "i11084",
-  "i238135",
-  "i4807268",
-  "v21782",
-  "v23134",
-  "i1784292",
-  "i1836722",
-  "i1845497",
-  "i220005",
-  "i5018046",
-  "i5164145",
-  "i5669577",
-  "i5727135",
-  "i8862636",
-  "v159050",
-  "i1972850",
-  "i3063614",
-  "i6146015",
-  "i6876830",
-  "i8175062",
-  "i92968",
-  "v29342",
-  "v6268",
-  "i1415723",
-  "i3255634",
   "i4497496",
   "i6327182",
   "i7320516",
@@ -2977,6 +2981,38 @@
   "i531948",
   "i5476253",
   "v26011",
-  "v61945"
+  "v61945",
+  "i10234529",
+  "i1130840",
+  "i22639",
+  "i2566114",
+  "i2814291",
+  "i378216",
+  "i5032687",
+  "i6791569",
+  "i680230",
+  "i74073",
+  "i7661830",
+  "i826724",
+  "v12487",
+  "v12694",
+  "v65786",
+  "i165032",
+  "i1842508",
+  "i54237",
+  "i6769948",
+  "i7758193",
+  "i7962263",
+  "i8431942",
+  "i8578262",
+  "i8599119",
+  "i9752522",
+  "i11000",
+  "i2692782",
+  "i399834",
+  "v133151",
+  "v146300",
+  "v19169",
+  "v48597"
  ]
 }
