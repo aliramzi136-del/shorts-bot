@@ -256,7 +256,12 @@
   "wfGo-1kM9OQ",
   "sPGzM3ktJVE",
   "Jatwf_XOncE",
-  "h_eoe--f5Jk"
+  "h_eoe--f5Jk",
+  "En5rSRdMh08",
+  "knQgrKNcYYQ",
+  "_ak28Nr7JAU",
+  "gen:a46623ca94",
+  "gen:f7f9895189"
  ],
  "published": [
   {
@@ -2002,6 +2007,30 @@
    "source_channel": "Kurzgesagt – In a Nutshell",
    "category": "human-body",
    "publish_at": "2026-12-30T19:42:00Z"
+  },
+  {
+   "video_id": "JzQOaQF_wck",
+   "title": "ماذا لو امتلك الإنسان قلبين؟",
+   "source": "_ak28Nr7JAU",
+   "source_channel": "Kurzgesagt – In a Nutshell",
+   "category": "human-body",
+   "publish_at": "2026-12-31T07:40:00Z"
+  },
+  {
+   "video_id": "0XWOysfRtoU",
+   "title": "كيف يرى روبيان المانتس العالم بأعين فريدة؟",
+   "source": "gen:a46623ca94",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2026-12-31T14:00:00Z"
+  },
+  {
+   "video_id": "nk7nY9XYWdo",
+   "title": "لماذا لا تشعر بالبرد في عينيك؟",
+   "source": "gen:f7f9895189",
+   "source_channel": "AI-ideas",
+   "category": "human-body",
+   "publish_at": "2026-12-31T19:52:00Z"
   }
  ],
  "fails": {
@@ -2362,7 +2391,7 @@
    "likes": 1
   },
   "5YDP3I12FtA": {
-   "views": 472,
+   "views": 473,
    "likes": 13
   },
   "IvQjCKzUKIk": {
@@ -2410,7 +2439,7 @@
    "likes": 0
   },
   "9gMswTmSXIE": {
-   "views": 39,
+   "views": 40,
    "likes": 0
   },
   "o72sBAj5W1I": {
@@ -2510,7 +2539,7 @@
    "likes": 11
   },
   "9eKqcSpzqfw": {
-   "views": 72,
+   "views": 73,
    "likes": 0
   },
   "M5UhxUzUSV0": {
@@ -2590,7 +2619,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 894,
+   "views": 896,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2690,7 +2719,7 @@
    "likes": 12
   },
   "AEL_2zPQYpo": {
-   "views": 34,
+   "views": 35,
    "likes": 0
   },
   "ojs6t5cNAIU": {
@@ -2698,7 +2727,7 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 1009,
+   "views": 1010,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
@@ -2810,7 +2839,7 @@
    "likes": 0
   },
   "-Fd9E0K_wWk": {
-   "views": 1085,
+   "views": 1087,
    "likes": 9
   },
   "E63TTOqN0sw": {
@@ -2818,7 +2847,7 @@
    "likes": 5
   },
   "EECkcYYMBs8": {
-   "views": 945,
+   "views": 946,
    "likes": 5
   },
   "nDr__V6gu48": {
@@ -2826,7 +2855,7 @@
    "likes": 7
   },
   "Y8IMsnXBXXE": {
-   "views": 96,
+   "views": 97,
    "likes": 0
   },
   "ccyNsGYYyp8": {
@@ -2842,7 +2871,7 @@
    "likes": 6
   },
   "TTrCorVR0-Y": {
-   "views": 704,
+   "views": 705,
    "likes": 5
   },
   "54rnL7iQ7I8": {
@@ -2858,37 +2887,15 @@
    "likes": 2
   },
   "dPMMw5t_-Vc": {
-   "views": 997,
+   "views": 1000,
    "likes": 12
+  },
+  "J1eS1Dli0ro": {
+   "views": 497,
+   "likes": 5
   }
  },
  "used_visuals": [
-  "v30438",
-  "v366595",
-  "i1177291",
-  "i4106766",
-  "v136933",
-  "v14",
-  "v176534",
-  "v184030",
-  "v203336",
-  "v212024",
-  "v219969",
-  "v238264",
-  "v25663",
-  "v280939",
-  "v581",
-  "v6436",
-  "i2559645",
-  "v12500",
-  "v171185",
-  "v173104",
-  "v18249",
-  "v234416",
-  "v2654",
-  "v298707",
-  "v42586",
-  "v50331",
   "v50588",
   "v55759",
   "v6851",
@@ -3062,6 +3069,32 @@
   "v126557",
   "v22831",
   "v380325",
-  "v5458"
+  "v5458",
+  "i4481185",
+  "i6942931",
+  "i72867",
+  "v16531",
+  "v17794",
+  "v29668",
+  "v345470",
+  "v5240",
+  "v5463",
+  "i1126750",
+  "i1285371",
+  "i2547084",
+  "i3048467",
+  "i6327182",
+  "i6877510",
+  "v216289",
+  "v216290",
+  "v334008",
+  "v99350",
+  "i114067",
+  "i1651452",
+  "i1783510",
+  "i2693308",
+  "i3170575",
+  "i9716320",
+  "v43613"
  ]
 }
