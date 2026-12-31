@@ -261,7 +261,10 @@
   "knQgrKNcYYQ",
   "_ak28Nr7JAU",
   "gen:a46623ca94",
-  "gen:f7f9895189"
+  "gen:f7f9895189",
+  "2i-S2N7cENw",
+  "gen:f6ecf42606",
+  "gen:1789df05a5"
  ],
  "published": [
   {
@@ -2031,6 +2034,30 @@
    "source_channel": "AI-ideas",
    "category": "human-body",
    "publish_at": "2026-12-31T19:52:00Z"
+  },
+  {
+   "video_id": "ZXhN7LrvNG8",
+   "title": "من أين يأتي معظم أكسجين الأرض؟",
+   "source": "2i-S2N7cENw",
+   "source_channel": "Veritasium",
+   "category": "earth",
+   "publish_at": "2027-01-01T07:57:00Z"
+  },
+  {
+   "video_id": "lNzc-GbVEEA",
+   "title": "لماذا لا تلتصق القطرات ببعض الأوراق؟",
+   "source": "gen:f6ecf42606",
+   "source_channel": "AI-ideas",
+   "category": "physics",
+   "publish_at": "2027-01-01T14:17:00Z"
+  },
+  {
+   "video_id": "Dc4mkSQvKz4",
+   "title": "لماذا هالة الشمس أحر بكثير من سطحها؟",
+   "source": "gen:1789df05a5",
+   "source_channel": "AI-ideas",
+   "category": "space",
+   "publish_at": "2027-01-01T19:31:00Z"
   }
  ],
  "fails": {
@@ -2055,7 +2082,8 @@
   "bU9xvXyWrdk": 1,
   "UAYFoeL5zDU": 1,
   "En5rSRdMh08": 1,
-  "_Jm620Z6wyo": 1
+  "_Jm620Z6wyo": 1,
+  "1JuzFJlw9-w": 1
  },
  "stats": {
   "9BUkngYIljM": {
@@ -2327,7 +2355,7 @@
    "likes": 0
   },
   "Dvi1FfTOfic": {
-   "views": 931,
+   "views": 933,
    "likes": 10
   },
   "Gts2XY0GqfY": {
@@ -2395,7 +2423,7 @@
    "likes": 13
   },
   "IvQjCKzUKIk": {
-   "views": 295,
+   "views": 296,
    "likes": 1
   },
   "sslDRdSsvco": {
@@ -2447,7 +2475,7 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 512,
+   "views": 513,
    "likes": 5
   },
   "RgflHWYYePU": {
@@ -2455,7 +2483,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 76,
+   "views": 77,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2523,7 +2551,7 @@
    "likes": 10
   },
   "7pakMDj3fkc": {
-   "views": 160,
+   "views": 162,
    "likes": 0
   },
   "Hq5mAriGC44": {
@@ -2543,7 +2571,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 747,
+   "views": 748,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2615,7 +2643,7 @@
    "likes": 3
   },
   "QwVRv8NuuHA": {
-   "views": 787,
+   "views": 789,
    "likes": 2
   },
   "c8m5coipBHM": {
@@ -2635,7 +2663,7 @@
    "likes": 2
   },
   "H9RyQY8n4tQ": {
-   "views": 745,
+   "views": 746,
    "likes": 4
   },
   "lKBlvUICoSI": {
@@ -2783,7 +2811,7 @@
    "likes": 9
   },
   "i1FdET1LXqE": {
-   "views": 961,
+   "views": 965,
    "likes": 10
   },
   "ZdWd3XGSnsE": {
@@ -2839,7 +2867,7 @@
    "likes": 0
   },
   "-Fd9E0K_wWk": {
-   "views": 1089,
+   "views": 1091,
    "likes": 9
   },
   "E63TTOqN0sw": {
@@ -2855,7 +2883,7 @@
    "likes": 7
   },
   "Y8IMsnXBXXE": {
-   "views": 97,
+   "views": 98,
    "likes": 0
   },
   "ccyNsGYYyp8": {
@@ -2871,11 +2899,11 @@
    "likes": 6
   },
   "TTrCorVR0-Y": {
-   "views": 705,
+   "views": 707,
    "likes": 5
   },
   "54rnL7iQ7I8": {
-   "views": 423,
+   "views": 424,
    "likes": 3
   },
   "IN83Ini1Wrc": {
@@ -2891,7 +2919,7 @@
    "likes": 12
   },
   "J1eS1Dli0ro": {
-   "views": 498,
+   "views": 499,
    "likes": 5
   },
   "cDokKuvAox0": {
@@ -2899,42 +2927,19 @@
    "likes": 2
   },
   "47Cml314xPM": {
-   "views": 677,
+   "views": 690,
    "likes": 8
+  },
+  "u2AxBhrPY8M": {
+   "views": 467,
+   "likes": 6
+  },
+  "ZDX9x5Z9quE": {
+   "views": 705,
+   "likes": 7
   }
  },
  "used_visuals": [
-  "v50588",
-  "v55759",
-  "v6851",
-  "i1599527",
-  "i1851456",
-  "i4060710",
-  "i4243709",
-  "i452927",
-  "i5234306",
-  "i5438288",
-  "i834593",
-  "i1033767",
-  "i1582259",
-  "i1635657",
-  "i2169514",
-  "i4464660",
-  "i5260865",
-  "i6071475",
-  "i7490320",
-  "i8485592",
-  "v175027",
-  "v372643",
-  "i4740077",
-  "i6775208",
-  "i8433579",
-  "v116447",
-  "v14278",
-  "v145737",
-  "v171361",
-  "v185082",
-  "v188508",
   "v213814",
   "v37694",
   "v37695",
@@ -3103,6 +3108,37 @@
   "i2693308",
   "i3170575",
   "i9716320",
-  "v43613"
+  "v43613",
+  "i10111851",
+  "i1861597",
+  "i2094261",
+  "i2591026",
+  "i3255634",
+  "i4833796",
+  "i6895599",
+  "i8424565",
+  "v159382",
+  "v215919",
+  "v216060",
+  "v307222",
+  "v312032",
+  "i4968242",
+  "i5154327",
+  "i6318497",
+  "i7543677",
+  "i7667236",
+  "i8222919",
+  "i8504392",
+  "i1789451",
+  "i2109202",
+  "i6881859",
+  "i788798",
+  "i89467",
+  "i978",
+  "v149447",
+  "v15299",
+  "v171764",
+  "v1992",
+  "v273064"
  ]
 }
