@@ -264,7 +264,10 @@
   "gen:f7f9895189",
   "2i-S2N7cENw",
   "gen:f6ecf42606",
-  "gen:1789df05a5"
+  "gen:1789df05a5",
+  "1JuzFJlw9-w",
+  "gen:8ef7e15c7f",
+  "gen:bb1bcf54ec"
  ],
  "published": [
   {
@@ -2058,6 +2061,30 @@
    "source_channel": "AI-ideas",
    "category": "space",
    "publish_at": "2027-01-01T19:31:00Z"
+  },
+  {
+   "video_id": "TP0tiQDc-II",
+   "title": "هل جسمك مصنوع من طاقة محبوسة؟",
+   "source": "1JuzFJlw9-w",
+   "source_channel": "PBS Space Time",
+   "category": "physics",
+   "publish_at": "2027-01-02T07:46:00Z"
+  },
+  {
+   "video_id": "LSpbQmpMrPs",
+   "title": "سر الصخور التي تحرك نفسها في وادي الموت!",
+   "source": "gen:8ef7e15c7f",
+   "source_channel": "AI-ideas",
+   "category": "earth",
+   "publish_at": "2027-01-02T13:42:00Z"
+  },
+  {
+   "video_id": "LMrvQdHjMHg",
+   "title": "لماذا تتذكر الغربان وجوه البشر بدقة شديدة؟",
+   "source": "gen:bb1bcf54ec",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2027-01-02T19:12:00Z"
   }
  ],
  "fails": {
@@ -2295,7 +2322,7 @@
    "likes": 0
   },
   "UTDnyb8h3Ds": {
-   "views": 914,
+   "views": 916,
    "likes": 13
   },
   "OJ1vnFEHwPU": {
@@ -2335,7 +2362,7 @@
    "likes": 7
   },
   "w0I26lLFsGk": {
-   "views": 823,
+   "views": 825,
    "likes": 5
   },
   "jFxbex6dCIc": {
@@ -2475,7 +2502,7 @@
    "likes": 1
   },
   "V1Ej5NiTcbk": {
-   "views": 513,
+   "views": 514,
    "likes": 5
   },
   "RgflHWYYePU": {
@@ -2535,7 +2562,7 @@
    "likes": 18
   },
   "0upEWUse1Qs": {
-   "views": 48,
+   "views": 49,
    "likes": 1
   },
   "X9qH6nt5KD0": {
@@ -2571,7 +2598,7 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 750,
+   "views": 753,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
@@ -2587,7 +2614,7 @@
    "likes": 0
   },
   "rh_xAvJmorc": {
-   "views": 400,
+   "views": 401,
    "likes": 7
   },
   "qfZJB22BBZg": {
@@ -2719,7 +2746,7 @@
    "likes": 0
   },
   "3f1vxvlUQks": {
-   "views": 511,
+   "views": 512,
    "likes": 3
   },
   "8vb8uKKOLJQ": {
@@ -2755,7 +2782,7 @@
    "likes": 4
   },
   "ivlBJhv3DZ4": {
-   "views": 1010,
+   "views": 1011,
    "likes": 7
   },
   "fiWd1rJ_OA8": {
@@ -2803,7 +2830,7 @@
    "likes": 6
   },
   "D83rTqGEOlo": {
-   "views": 480,
+   "views": 482,
    "likes": 9
   },
   "XneznhRWCGg": {
@@ -2855,7 +2882,7 @@
    "likes": 9
   },
   "kNnhQV1d6mQ": {
-   "views": 922,
+   "views": 924,
    "likes": 8
   },
   "zhlQY3KyPJc": {
@@ -2891,7 +2918,7 @@
    "likes": 2
   },
   "3w6LUccHV50": {
-   "views": 564,
+   "views": 565,
    "likes": 7
   },
   "fvb8oHoDTY4": {
@@ -2907,7 +2934,7 @@
    "likes": 3
   },
   "IN83Ini1Wrc": {
-   "views": 589,
+   "views": 590,
    "likes": 7
   },
   "MuVUIBmvFh8": {
@@ -2935,50 +2962,23 @@
    "likes": 6
   },
   "ZDX9x5Z9quE": {
-   "views": 711,
+   "views": 714,
    "likes": 7
   },
   "YwKvsDe-M9k": {
    "views": 997,
    "likes": 4
+  },
+  "M-4cEAhZXh0": {
+   "views": 741,
+   "likes": 7
+  },
+  "FFKCYK6_Jq4": {
+   "views": 985,
+   "likes": 5
   }
  },
  "used_visuals": [
-  "v213814",
-  "v37694",
-  "v37695",
-  "v55982",
-  "v66516",
-  "v66949",
-  "i10427080",
-  "i10505617",
-  "i2952073",
-  "i436567",
-  "i4718580",
-  "i5576668",
-  "i7448590",
-  "i7454661",
-  "i8233573",
-  "i8387465",
-  "i9971562",
-  "v370423",
-  "v379423",
-  "i1248089",
-  "i1278142",
-  "i1751326",
-  "i210640",
-  "i253437",
-  "i2608394",
-  "i3191580",
-  "i414941",
-  "i479270",
-  "i56645",
-  "i67763",
-  "i7454951",
-  "v212001",
-  "i1281282",
-  "i2267910",
-  "i2634974",
   "i4771828",
   "i5045848",
   "i7118123",
@@ -3143,6 +3143,41 @@
   "v15299",
   "v171764",
   "v1992",
-  "v273064"
+  "v273064",
+  "i103417",
+  "i11150",
+  "i1582259",
+  "i18753",
+  "i2854748",
+  "i4050182",
+  "i8175062",
+  "i913046",
+  "v12500",
+  "v147290",
+  "v150865",
+  "v159050",
+  "v211789",
+  "v8579",
+  "i1557110",
+  "i2360374",
+  "i4353699",
+  "i4405542",
+  "i4965456",
+  "i50700",
+  "i56930",
+  "i7448436",
+  "i74773",
+  "v162729",
+  "v290297",
+  "v63231",
+  "i3916078",
+  "i7825139",
+  "i8024809",
+  "i8026954",
+  "i8378189",
+  "i8615203",
+  "i8693889",
+  "i9814751",
+  "v72582"
  ]
 }
