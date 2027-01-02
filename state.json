@@ -267,7 +267,10 @@
   "gen:1789df05a5",
   "1JuzFJlw9-w",
   "gen:8ef7e15c7f",
-  "gen:bb1bcf54ec"
+  "gen:bb1bcf54ec",
+  "NUmN4bMirSY",
+  "gen:8a31b0042e",
+  "gen:342a601967"
  ],
  "published": [
   {
@@ -2085,6 +2088,30 @@
    "source_channel": "AI-ideas",
    "category": "animals",
    "publish_at": "2027-01-02T19:12:00Z"
+  },
+  {
+   "video_id": "AADt8s1wfvI",
+   "title": "لماذا انقرضت الحيوانات ذات الأنياب السيفية تماماً؟",
+   "source": "NUmN4bMirSY",
+   "source_channel": "MinuteEarth",
+   "category": "animals",
+   "publish_at": "2027-01-03T08:03:00Z"
+  },
+  {
+   "video_id": "6Vx83wiF-Is",
+   "title": "لماذا لا تتجمد الحرباء في البرد؟",
+   "source": "gen:8a31b0042e",
+   "source_channel": "AI-ideas",
+   "category": "animals",
+   "publish_at": "2027-01-03T14:13:00Z"
+  },
+  {
+   "video_id": "HOaNYFZl8oc",
+   "title": "ماذا لو كان للأرض قمران؟",
+   "source": "gen:342a601967",
+   "source_channel": "AI-ideas",
+   "category": "space",
+   "publish_at": "2027-01-03T19:29:00Z"
   }
  ],
  "fails": {
@@ -2114,7 +2141,7 @@
  },
  "stats": {
   "9BUkngYIljM": {
-   "views": 17,
+   "views": 18,
    "likes": 0
   },
   "S0BAywuoXAk": {
@@ -2242,7 +2269,7 @@
    "likes": 0
   },
   "ypVxqzjZoqw": {
-   "views": 1031,
+   "views": 1033,
    "likes": 6
   },
   "RJgVu7LYdtM": {
@@ -2462,7 +2489,7 @@
    "likes": 3
   },
   "umOrattVtWg": {
-   "views": 960,
+   "views": 961,
    "likes": 16
   },
   "sR5St6YFUKA": {
@@ -2510,7 +2537,7 @@
    "likes": 7
   },
   "EeCCP2l-aA4": {
-   "views": 77,
+   "views": 79,
    "likes": 1
   },
   "pZi8WEeOngY": {
@@ -2598,11 +2625,11 @@
    "likes": 0
   },
   "M5UhxUzUSV0": {
-   "views": 753,
+   "views": 754,
    "likes": 4
   },
   "ZHPIrRxMkN0": {
-   "views": 4,
+   "views": 5,
    "likes": 0
   },
   "UW6nvdXT-1Q": {
@@ -2666,7 +2693,7 @@
    "likes": 3
   },
   "kh-UTDm_Eg4": {
-   "views": 198,
+   "views": 199,
    "likes": 3
   },
   "QwVRv8NuuHA": {
@@ -2674,7 +2701,7 @@
    "likes": 2
   },
   "c8m5coipBHM": {
-   "views": 896,
+   "views": 897,
    "likes": 3
   },
   "XrcqxW8fbo8": {
@@ -2746,7 +2773,7 @@
    "likes": 0
   },
   "3f1vxvlUQks": {
-   "views": 512,
+   "views": 513,
    "likes": 3
   },
   "8vb8uKKOLJQ": {
@@ -2754,7 +2781,7 @@
    "likes": 4
   },
   "sRwXpjD5fjw": {
-   "views": 34,
+   "views": 35,
    "likes": 0
   },
   "KsQOyDiNx18": {
@@ -2850,7 +2877,7 @@
    "likes": 10
   },
   "OS3o1OnZ3yU": {
-   "views": 1008,
+   "views": 1011,
    "likes": 7
   },
   "nEe02UOHlTE": {
@@ -2902,7 +2929,7 @@
    "likes": 5
   },
   "EECkcYYMBs8": {
-   "views": 946,
+   "views": 947,
    "likes": 5
   },
   "nDr__V6gu48": {
@@ -2914,19 +2941,19 @@
    "likes": 0
   },
   "ccyNsGYYyp8": {
-   "views": 81,
+   "views": 82,
    "likes": 2
   },
   "3w6LUccHV50": {
-   "views": 565,
+   "views": 566,
    "likes": 7
   },
   "fvb8oHoDTY4": {
-   "views": 796,
+   "views": 797,
    "likes": 6
   },
   "TTrCorVR0-Y": {
-   "views": 707,
+   "views": 711,
    "likes": 5
   },
   "54rnL7iQ7I8": {
@@ -2946,7 +2973,7 @@
    "likes": 12
   },
   "J1eS1Dli0ro": {
-   "views": 499,
+   "views": 501,
    "likes": 5
   },
   "cDokKuvAox0": {
@@ -2958,11 +2985,11 @@
    "likes": 8
   },
   "u2AxBhrPY8M": {
-   "views": 469,
+   "views": 471,
    "likes": 6
   },
   "ZDX9x5Z9quE": {
-   "views": 715,
+   "views": 717,
    "likes": 7
   },
   "YwKvsDe-M9k": {
@@ -2974,43 +3001,19 @@
    "likes": 7
   },
   "FFKCYK6_Jq4": {
-   "views": 996,
+   "views": 995,
    "likes": 5
   },
   "qAfEIXVTCEU": {
-   "views": 391,
+   "views": 405,
    "likes": 5
+  },
+  "MMossbSnp44": {
+   "views": 763,
+   "likes": 2
   }
  },
  "used_visuals": [
-  "i4771828",
-  "i5045848",
-  "i7118123",
-  "i892509",
-  "v159049",
-  "v84705",
-  "v84708",
-  "v8605",
-  "i2179122",
-  "i2568476",
-  "i3556090",
-  "i4882633",
-  "i5394604",
-  "i569515",
-  "i6625472",
-  "i707069",
-  "v202987",
-  "v329200",
-  "i10233816",
-  "i3467000",
-  "i4231466",
-  "i4286600",
-  "v120796",
-  "v15831",
-  "v229623",
-  "v303795",
-  "i1867636",
-  "i2432374",
   "i316571",
   "i4398812",
   "i4970738",
@@ -3182,6 +3185,34 @@
   "i8615203",
   "i8693889",
   "i9814751",
-  "v72582"
+  "v72582",
+  "i2103202",
+  "i2361813",
+  "i4667644",
+  "i4787681",
+  "i7744375",
+  "i801369",
+  "v169896",
+  "v170539",
+  "v29044",
+  "v47835",
+  "i164381",
+  "i2181884",
+  "i2897757",
+  "i67640",
+  "i7135677",
+  "i8011090",
+  "i8843818",
+  "i7020013",
+  "i7855153",
+  "i9265149",
+  "v1236",
+  "v135988",
+  "v145367",
+  "v174708",
+  "v2611",
+  "v31377",
+  "v8947",
+  "v9141"
  ]
 }
